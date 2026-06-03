@@ -1,0 +1,505 @@
+<!DOCTYPE html>
+<html lang="de-AT">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ewig Grün — Würdevolle Grabpflege in Wien, mit Foto-Nachweis</title>
+<meta name="description" content="Ewig Grün pflegt das Grab Ihrer Liebsten in Wien — würdevoll, verlässlich und mit Foto-Nachweis nach jedem Pflegegang. Transparente Pakete ab €19/Monat. Auch für Angehörige im Ausland.">
+<meta property="og:title" content="Ewig Grün — Würdevolle Grabpflege in Wien">
+<meta property="og:description" content="Grabpflege im Abo, mit Foto-Nachweis nach jedem Pflegegang. Auch für Angehörige, die weit weg leben.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="de_AT">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opt@0,300;0,400;0,500;1,400&family=Geist:wght@300;400;500;600&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{
+  --canvas:#F7F6F3;
+  --canvas-pure:#FBFBFA;
+  --surface:#FFFFFF;
+  --ink:#22302A;          /* deep warm charcoal-green */
+  --ink-soft:#3A4843;
+  --muted:#75807A;
+  --border:#E7E5E0;
+  --green:#2F5D4C;        /* deep evergreen accent */
+  --green-deep:#22473A;
+  --sage:#EDF1EC;         /* pale washed green */
+  --sage-text:#33614F;
+  --sand:#F3EDE2;         /* warm pale sand */
+  --sand-text:#8A6A3B;
+  --serif:'Newsreader',Georgia,serif;
+  --sans:'Geist','Helvetica Neue',sans-serif;
+  --mono:'Geist Mono','SF Mono',monospace;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  font-family:var(--sans);
+  background:var(--canvas);
+  color:var(--ink);
+  line-height:1.6;
+  font-weight:400;
+  -webkit-font-smoothing:antialiased;
+  overflow-x:hidden;
+}
+.wrap{max-width:1120px;margin:0 auto;padding:0 28px}
+.narrow{max-width:760px;margin:0 auto;padding:0 28px}
+a{color:inherit;text-decoration:none}
+
+/* ambient drifting blob */
+.ambient{position:fixed;inset:0;pointer-events:none;z-index:0;overflow:hidden}
+.ambient::before{
+  content:"";position:absolute;top:-20%;left:-10%;width:60vw;height:60vw;
+  background:radial-gradient(circle,rgba(47,93,76,0.05),transparent 60%);
+  border-radius:50%;animation:drift 26s ease-in-out infinite alternate;
+}
+@keyframes drift{from{transform:translate(0,0)}to{transform:translate(18vw,12vh)}}
+
+/* NAV */
+nav{
+  position:sticky;top:0;z-index:50;
+  backdrop-filter:saturate(140%) blur(12px);
+  background:rgba(247,246,243,0.82);
+  border-bottom:1px solid var(--border);
+}
+.nav-inner{display:flex;align-items:center;justify-content:space-between;height:68px}
+.brand{display:flex;align-items:center;gap:10px;font-family:var(--serif);font-size:1.32rem;font-weight:500;letter-spacing:-0.02em}
+.brand svg{flex:none}
+.nav-links{display:flex;align-items:center;gap:30px}
+.nav-links a{font-size:.92rem;color:var(--ink-soft)}
+.nav-links a:hover{color:var(--green)}
+.btn{
+  display:inline-flex;align-items:center;gap:8px;
+  background:var(--ink);color:#fff;font-size:.92rem;font-weight:500;
+  padding:11px 20px;border-radius:6px;border:1px solid var(--ink);
+  transition:transform .15s ease, background .2s ease;cursor:pointer;
+}
+.btn:hover{background:#33433C}
+.btn:active{transform:scale(.98)}
+.btn-ghost{background:transparent;color:var(--ink);border:1px solid var(--border)}
+.btn-ghost:hover{background:#fff;border-color:var(--ink)}
+@media(max-width:760px){.nav-links a:not(.btn){display:none}}
+
+/* HERO */
+header{position:relative;z-index:1;padding:96px 0 80px}
+.eyebrow{font-family:var(--mono);font-size:.72rem;letter-spacing:.16em;text-transform:uppercase;color:var(--muted);margin-bottom:22px}
+h1{font-family:var(--serif);font-weight:400;font-size:clamp(2.7rem,6vw,4.4rem);line-height:1.06;letter-spacing:-0.03em;color:var(--ink);max-width:14ch}
+h1 em{font-style:italic;color:var(--green)}
+.lede{font-size:1.17rem;color:var(--ink-soft);max-width:54ch;margin-top:26px;line-height:1.62}
+.hero-cta{display:flex;gap:14px;margin-top:38px;flex-wrap:wrap}
+.hero-meta{display:flex;gap:30px;margin-top:46px;flex-wrap:wrap}
+.hero-meta div{display:flex;flex-direction:column}
+.hero-meta b{font-family:var(--serif);font-size:1.6rem;font-weight:500;color:var(--green)}
+.hero-meta span{font-size:.84rem;color:var(--muted)}
+
+.hero-visual{
+  margin-top:64px;border:1px solid var(--border);border-radius:12px;overflow:hidden;
+  background:var(--surface);position:relative;aspect-ratio:16/7;
+}
+.hero-visual img{width:100%;height:100%;object-fit:cover;filter:saturate(.7) brightness(.96) sepia(.08)}
+.hero-visual::after{content:"";position:absolute;inset:0;background:linear-gradient(115deg,rgba(34,71,58,0.55),rgba(34,48,42,0.15) 60%,transparent)}
+.hero-quote{position:absolute;left:32px;bottom:28px;z-index:2;color:#fff;font-family:var(--serif);font-style:italic;font-size:clamp(1.1rem,2.4vw,1.6rem);max-width:24ch;line-height:1.25;text-shadow:0 1px 14px rgba(0,0,0,.35)}
+
+/* SECTIONS */
+section{position:relative;z-index:1;padding:84px 0}
+.tag{display:inline-block;font-family:var(--mono);font-size:.68rem;letter-spacing:.12em;text-transform:uppercase;padding:5px 12px;border-radius:9999px;background:var(--sage);color:var(--sage-text);margin-bottom:18px}
+.tag.sand{background:var(--sand);color:var(--sand-text)}
+h2{font-family:var(--serif);font-weight:400;font-size:clamp(2rem,4vw,2.9rem);line-height:1.12;letter-spacing:-0.025em;max-width:20ch}
+h2 em{font-style:italic;color:var(--green)}
+.section-lede{font-size:1.08rem;color:var(--ink-soft);max-width:56ch;margin-top:18px}
+
+/* TRUST STRIP */
+.trust{border-top:1px solid var(--border);border-bottom:1px solid var(--border);background:var(--canvas-pure);padding:30px 0}
+.trust-inner{display:flex;gap:42px;flex-wrap:wrap;align-items:center;justify-content:center;font-size:.9rem;color:var(--muted)}
+.trust-inner span{display:flex;align-items:center;gap:9px}
+.trust-inner svg{color:var(--green)}
+
+/* HOW: bento */
+.bento{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:48px}
+.card{border:1px solid var(--border);border-radius:12px;background:var(--surface);padding:32px;transition:box-shadow .2s ease,transform .2s ease}
+.card:hover{box-shadow:0 2px 8px rgba(0,0,0,.04);transform:translateY(-2px)}
+.step-num{font-family:var(--mono);font-size:.72rem;color:var(--green);letter-spacing:.1em}
+.card h3{font-family:var(--serif);font-weight:500;font-size:1.32rem;margin:14px 0 10px;letter-spacing:-0.01em}
+.card p{font-size:.96rem;color:var(--ink-soft)}
+.ic{width:42px;height:42px;border-radius:10px;background:var(--sage);display:flex;align-items:center;justify-content:center;color:var(--sage-text);margin-bottom:6px}
+@media(max-width:860px){.bento{grid-template-columns:1fr}}
+
+/* PRICING */
+.prices{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:48px}
+.price{border:1px solid var(--border);border-radius:12px;background:var(--surface);padding:34px 30px;display:flex;flex-direction:column}
+.price.feature{border-color:var(--green);background:#fff;position:relative}
+.price.feature::before{content:"Beliebt bei Angehörigen im Ausland";position:absolute;top:-12px;left:30px;font-family:var(--mono);font-size:.62rem;letter-spacing:.1em;text-transform:uppercase;background:var(--green);color:#fff;padding:5px 12px;border-radius:9999px}
+.price h3{font-family:var(--serif);font-weight:500;font-size:1.5rem}
+.price .amt{font-family:var(--serif);font-size:2.7rem;font-weight:400;color:var(--green);margin:14px 0 2px;letter-spacing:-0.02em}
+.price .amt small{font-size:1rem;color:var(--muted);font-family:var(--sans)}
+.price .yr{font-size:.84rem;color:var(--muted);margin-bottom:22px}
+.price ul{list-style:none;display:flex;flex-direction:column;gap:12px;margin-bottom:28px;flex:1}
+.price li{display:flex;gap:10px;font-size:.95rem;color:var(--ink-soft);align-items:flex-start}
+.price li svg{flex:none;color:var(--green);margin-top:3px}
+.price .btn{width:100%;justify-content:center}
+@media(max-width:860px){.prices{grid-template-columns:1fr}}
+.price-note{text-align:center;font-size:.88rem;color:var(--muted);margin-top:24px}
+
+/* PHOTO PROOF feature */
+.proof{display:grid;grid-template-columns:1.1fr 1fr;gap:54px;align-items:center}
+.proof-card{border:1px solid var(--border);border-radius:12px;background:var(--surface);overflow:hidden}
+.proof-bar{display:flex;align-items:center;gap:7px;padding:14px 18px;border-bottom:1px solid var(--border)}
+.proof-bar i{width:11px;height:11px;border-radius:50%;background:#E2E0DB;display:block}
+.proof-body{padding:0}
+.proof-body img{width:100%;display:block;aspect-ratio:16/10;object-fit:cover;filter:saturate(.85)}
+.proof-msg{padding:20px 22px;font-size:.95rem;color:var(--ink-soft);border-top:1px solid var(--border)}
+.proof-msg .meta{font-family:var(--mono);font-size:.72rem;color:var(--muted);margin-bottom:8px;letter-spacing:.05em}
+@media(max-width:860px){.proof{grid-template-columns:1fr;gap:34px}}
+
+/* DIASPORA */
+.diaspora{background:var(--green-deep);color:#EAF0EC;border-radius:0}
+.diaspora .wrap{padding-top:84px;padding-bottom:84px}
+.diaspora .tag{background:rgba(255,255,255,.1);color:#CFE0D6}
+.diaspora h2{color:#fff}
+.diaspora h2 em{color:#A9CDB9}
+.diaspora .section-lede{color:#C6D4CB}
+.diaspora-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:44px}
+.d-card{border:1px solid rgba(255,255,255,.12);border-radius:12px;padding:28px;background:rgba(255,255,255,.03)}
+.d-card h3{font-family:var(--serif);font-size:1.2rem;font-weight:500;margin-bottom:8px;color:#fff}
+.d-card p{font-size:.92rem;color:#BFD0C5}
+.d-en{font-family:var(--mono);font-size:.78rem;letter-spacing:.04em;color:#9CC0AB;margin-top:40px;text-align:center}
+@media(max-width:860px){.diaspora-grid{grid-template-columns:1fr}}
+
+/* FAQ */
+.faq-item{border-bottom:1px solid var(--border)}
+.faq-q{width:100%;text-align:left;background:none;border:none;cursor:pointer;padding:24px 0;display:flex;justify-content:space-between;align-items:center;gap:20px;font-family:var(--serif);font-size:1.18rem;color:var(--ink);font-weight:500}
+.faq-q .pm{font-family:var(--sans);font-size:1.5rem;color:var(--green);flex:none;line-height:1;transition:transform .2s ease}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease}
+.faq-a p{padding:0 0 24px;color:var(--ink-soft);font-size:.98rem;max-width:64ch}
+.faq-item.open .faq-a{max-height:320px}
+.faq-item.open .pm{transform:rotate(45deg)}
+
+/* FORM */
+.form-wrap{background:var(--canvas-pure);border-top:1px solid var(--border)}
+form{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:40px}
+.field{display:flex;flex-direction:column;gap:7px}
+.field.full{grid-column:1/-1}
+label{font-size:.82rem;color:var(--ink-soft);font-weight:500}
+input,select,textarea{
+  font-family:var(--sans);font-size:.96rem;color:var(--ink);
+  background:var(--surface);border:1px solid var(--border);border-radius:6px;
+  padding:13px 14px;outline:none;transition:border-color .15s ease;
+}
+input:focus,select:focus,textarea:focus{border-color:var(--green)}
+textarea{resize:vertical;min-height:108px}
+.form-foot{grid-column:1/-1;display:flex;align-items:center;justify-content:space-between;gap:20px;flex-wrap:wrap}
+.form-foot small{color:var(--muted);font-size:.82rem;max-width:42ch}
+.ok{display:none;grid-column:1/-1;background:var(--sage);color:var(--sage-text);border-radius:8px;padding:18px 20px;font-size:.95rem}
+@media(max-width:760px){form{grid-template-columns:1fr}}
+
+/* FOOTER */
+footer{background:var(--ink);color:#C8D2CC;padding:64px 0 36px;position:relative;z-index:1}
+.foot-top{display:grid;grid-template-columns:2fr 1fr 1fr;gap:40px;padding-bottom:40px;border-bottom:1px solid rgba(255,255,255,.12)}
+.foot-brand{display:flex;align-items:center;gap:10px;font-family:var(--serif);font-size:1.3rem;color:#fff;margin-bottom:14px}
+.foot-top p{font-size:.9rem;max-width:40ch;color:#A9B6AF}
+.foot-col h4{font-size:.78rem;text-transform:uppercase;letter-spacing:.1em;color:#fff;margin-bottom:16px;font-weight:600}
+.foot-col a{display:block;font-size:.9rem;color:#A9B6AF;margin-bottom:10px}
+.foot-col a:hover{color:#fff}
+.foot-bottom{display:flex;justify-content:space-between;gap:18px;flex-wrap:wrap;padding-top:26px;font-size:.8rem;color:#8B978F}
+.foot-bottom .mono{font-family:var(--mono)}
+@media(max-width:760px){.foot-top{grid-template-columns:1fr}}
+
+/* reveal */
+.reveal{opacity:0;transform:translateY(12px)}
+.reveal.in{opacity:1;transform:none;transition:opacity .6s cubic-bezier(.16,1,.3,1),transform .6s cubic-bezier(.16,1,.3,1)}
+</style>
+</head>
+<body>
+<div class="ambient"></div>
+
+<nav>
+  <div class="wrap nav-inner">
+    <a href="#top" class="brand">
+      <svg width="24" height="24" viewBox="0 0 24 24" fill="none"><path d="M12 22V9" stroke="#2F5D4C" stroke-width="1.6" stroke-linecap="round"/><path d="M12 13C12 13 7.5 12.5 6 9C9.5 8 12 11 12 11C12 11 14.5 8 18 9C16.5 12.5 12 13 12 13Z" fill="#2F5D4C"/><path d="M12 8.5C12 8.5 9.8 7 10.4 4C13 4.4 12 8.5 12 8.5Z" fill="#2F5D4C"/></svg>
+      Ewig Grün
+    </a>
+    <div class="nav-links">
+      <a href="#ablauf">So funktioniert's</a>
+      <a href="#pakete">Pakete</a>
+      <a href="#diaspora">Im Ausland</a>
+      <a href="#faq">Fragen</a>
+      <a href="#anfrage" class="btn">Grab anfragen</a>
+    </div>
+  </div>
+</nav>
+
+<header id="top">
+  <div class="wrap">
+    <p class="eyebrow reveal">Grabpflege · Wien &amp; Umland</p>
+    <h1 class="reveal">Damit das Grab gepflegt bleibt — <em>auch wenn Sie nicht in der Nähe sind.</em></h1>
+    <p class="lede reveal">Ewig Grün übernimmt die Pflege des Grabes Ihrer Liebsten in Wien: würdevoll, verlässlich und mit einem <strong>Foto-Nachweis nach jedem Pflegegang</strong>. Transparente Pakete, einfach online anfragen.</p>
+    <div class="hero-cta reveal">
+      <a href="#anfrage" class="btn">Unverbindlich anfragen</a>
+      <a href="#pakete" class="btn btn-ghost">Pakete &amp; Preise ansehen</a>
+    </div>
+    <div class="hero-meta reveal">
+      <div><b>ab €19</b><span>pro Monat</span></div>
+      <div><b>Foto</b><span>nach jedem Gang</span></div>
+      <div><b>55</b><span>Wiener Friedhöfe</span></div>
+    </div>
+    <div class="hero-visual reveal">
+      <img src="https://picsum.photos/seed/ewiggruen-garden7/1400/620" alt="Ruhiger, gepflegter Friedhof mit Grabbepflanzung im Morgenlicht">
+      <p class="hero-quote">„Ein gepflegtes Grab ist ein stiller Brief an jene, die wir vermissen."</p>
+    </div>
+  </div>
+</header>
+
+<div class="trust">
+  <div class="wrap trust-inner reveal">
+    <span><svg width="18" height="18" viewBox="0 0 24 24" fill="none"><path d="M20 6L9 17l-5-5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg> Foto-Nachweis nach jedem Pflegegang</span>
+    <span><svg width="18" height="18" viewBox="0 0 24 24" fill="none"><path d="M20 6L9 17l-5-5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg> Transparente Festpreise</span>
+    <span><svg width="18" height="18" viewBox="0 0 24 24" fill="none"><path d="M20 6L9 17l-5-5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg> Jährlich kündbar</span>
+    <span><svg width="18" height="18" viewBox="0 0 24 24" fill="none"><path d="M20 6L9 17l-5-5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg> Persönlicher Ansprechpartner</span>
+  </div>
+</div>
+
+<!-- KONTEXT / GLAUBWÜRDIGKEIT -->
+<section style="padding:72px 0 0">
+  <div class="narrow" style="text-align:center">
+    <span class="tag reveal">Warum es uns gibt</span>
+    <h2 class="reveal" style="margin:0 auto">Ein Grab zu pflegen ist eine Pflicht — <em>aber nicht immer möglich.</em></h2>
+    <p class="section-lede reveal" style="margin:18px auto 0">In Wien werden rund 550.000 Grabstellen betreut, viele auf dem Zentralfriedhof mit etwa 330.000 Gräbern. Gleichzeitig leben rund 640.000 Österreicherinnen und Österreicher im Ausland — fern von der Ruhestätte ihrer Familie. Ewig Grün schließt diese Lücke: zwischen der Verantwortung, die bleibt, und der Nähe, die fehlt.</p>
+    <p class="reveal" style="font-family:var(--mono);font-size:.72rem;color:var(--muted);letter-spacing:.04em;margin-top:18px">Quellen: Friedhöfe Wien GmbH · Statistik Austria</p>
+  </div>
+</section>
+
+<!-- ABLAUF -->
+<section id="ablauf">
+  <div class="wrap">
+    <span class="tag reveal">So funktioniert's</span>
+    <h2 class="reveal">In drei ruhigen Schritten <em>zur gepflegten Ruhestätte.</em></h2>
+    <p class="section-lede reveal">Kein Papierkram vor Ort, kein Rätselraten über die Kosten. Sie sagen uns, um welches Grab es geht — den Rest übernehmen wir.</p>
+    <div class="bento">
+      <div class="card reveal">
+        <div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none"><path d="M12 21s-7-4.5-7-10a7 7 0 0114 0c0 5.5-7 10-7 10z" stroke="currentColor" stroke-width="1.6"/><circle cx="12" cy="11" r="2.4" stroke="currentColor" stroke-width="1.6"/></svg></div>
+        <div class="step-num">01</div>
+        <h3>Grab nennen</h3>
+        <p>Sie teilen uns Friedhof, Abteilung und Grabnummer mit — bequem über das Online-Formular. Foto genügt, wenn Sie die Nummer nicht kennen.</p>
+      </div>
+      <div class="card reveal">
+        <div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none"><path d="M5 12l4-7h6l4 7-7 7-7-7z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg></div>
+        <div class="step-num">02</div>
+        <h3>Paket wählen</h3>
+        <p>Drei klare Pakete mit Festpreis. Wir bestätigen den Zustand des Grabes und starten — auf Wunsch zuerst mit einem einzelnen Pflegegang zum Kennenlernen.</p>
+      </div>
+      <div class="card reveal">
+        <div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none"><rect x="3" y="6" width="18" height="14" rx="2" stroke="currentColor" stroke-width="1.6"/><circle cx="12" cy="13" r="3.2" stroke="currentColor" stroke-width="1.6"/><path d="M8 6l1.5-2h5L16 6" stroke="currentColor" stroke-width="1.6"/></svg></div>
+        <div class="step-num">03</div>
+        <h3>Foto erhalten</h3>
+        <p>Nach jedem Pflegegang bekommen Sie ein Foto per E-Mail oder WhatsApp. Sie sehen mit eigenen Augen, dass alles in würdevollem Zustand ist.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PHOTO PROOF -->
+<section style="padding-top:0">
+  <div class="wrap proof">
+    <div class="reveal">
+      <span class="tag sand">Unser Versprechen</span>
+      <h2>Der Foto-Nachweis. <em>Vertrauen, das man sehen kann.</em></h2>
+      <p class="section-lede">Die meisten Friedhofsgärtner arbeiten im Verborgenen. Wir nicht. Nach jedem Besuch dokumentieren wir das gepflegte Grab und schicken es Ihnen — mit Datum und kurzer Notiz, was wir gemacht haben.</p>
+      <p class="section-lede" style="margin-top:14px">Gerade für Angehörige, die weit weg leben, ist das mehr als ein Service: Es ist Gewissheit.</p>
+    </div>
+    <div class="proof-card reveal">
+      <div class="proof-bar"><i></i><i></i><i></i></div>
+      <div class="proof-body"><img src="https://picsum.photos/seed/ewiggruen-flowers3/900/560" alt="Foto-Nachweis eines frisch gepflegten Grabes mit Bepflanzung"></div>
+      <div class="proof-msg">
+        <div class="meta">Ewig Grün · Pflegegang vom 03.06.2026 · 09:24</div>
+        Heute gepflegt: gegossen, Unkraut entfernt, Grabfläche gesäubert und frischen Sommerschmuck gesetzt. Das Grab ist in würdevollem Zustand. Herzliche Grüße aus Wien.
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PAKETE -->
+<section id="pakete" class="form-wrap" style="border-bottom:1px solid var(--border)">
+  <div class="wrap">
+    <span class="tag reveal">Pakete &amp; Preise</span>
+    <h2 class="reveal">Klare Pakete. <em>Keine Überraschungen.</em></h2>
+    <p class="section-lede reveal">Alle Preise sind Jahrespreise, bequem monatlich verrechenbar. Foto-Nachweis ist in jedem Paket enthalten. Jährlich kündbar.</p>
+    <div class="prices">
+      <div class="price reveal">
+        <h3>Basis</h3>
+        <div class="amt">€19<small> /Monat</small></div>
+        <div class="yr">€228 im Jahr · rund 10 Pflegegänge</div>
+        <ul>
+          <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none"><path d="M20 6L9 17l-5-5" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>Gießen der Bepflanzung</li>
+          <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none"><path d="M20 6L9 17l-5-5" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>Unkraut jäten &amp; Grab säubern</li>
+          <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none"><path d="M20 6L9 17l-5-5" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>Laub entfernen, Fläche abkehren</li>
+          <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none"><path d="M20 6L9 17l-5-5" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>Foto-Nachweis monatlich</li>
+        </ul>
+        <a href="#anfrage" class="btn btn-ghost">Basis anfragen</a>
+      </div>
+      <div class="price feature reveal">
+        <h3>Standard</h3>
+        <div class="amt">€39<small> /Monat</small></div>
+        <div class="yr">€468 im Jahr · rund 16 Pflegegänge</div>
+        <ul>
+          <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none"><path d="M20 6L9 17l-5-5" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>Alle Leistungen aus Basis</li>
+          <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none"><path d="M20 6L9 17l-5-5" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>Saisonale Wechselbepflanzung (Frühling, Sommer, Herbst)</li>
+          <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none"><path d="M20 6L9 17l-5-5" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>Grabschmuck zu Allerheiligen</li>
+          <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none"><path d="M20 6L9 17l-5-5" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>Foto-Nachweis nach jedem Gang</li>
+        </ul>
+        <a href="#anfrage" class="btn">Standard anfragen</a>
+      </div>
+      <div class="price reveal">
+        <h3>Premium</h3>
+        <div class="amt">€69<small> /Monat</small></div>
+        <div class="yr">€828 im Jahr · rund 20 Pflegegänge</div>
+        <ul>
+          <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none"><path d="M20 6L9 17l-5-5" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>Alle Leistungen aus Standard</li>
+          <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none"><path d="M20 6L9 17l-5-5" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>Grabstein-Reinigung 1× jährlich</li>
+          <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none"><path d="M20 6L9 17l-5-5" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>Sonderschmuck zum Jahrestag</li>
+          <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none"><path d="M20 6L9 17l-5-5" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>Persönlicher Ansprechpartner · auch englischsprachig</li>
+        </ul>
+        <a href="#anfrage" class="btn btn-ghost">Premium anfragen</a>
+      </div>
+    </div>
+    <p class="price-note">Lieber erst kennenlernen? Einzelner Pflegegang ab €35 (Urnengrab) bzw. €49 (Erdgrab) — ganz ohne Abo.</p>
+  </div>
+</section>
+
+<!-- DIASPORA -->
+<section id="diaspora" class="diaspora">
+  <div class="wrap">
+    <span class="tag reveal">Für Angehörige im Ausland</span>
+    <h2 class="reveal">Sie leben weit weg? <em>Wir sind vor Ort.</em></h2>
+    <p class="section-lede reveal">Rund 640.000 Österreicherinnen und Österreicher leben im Ausland. Viele tragen ein Familiengrab in Wien im Herzen — können sich aber nicht selbst darum kümmern. Genau dafür gibt es Ewig Grün.</p>
+    <div class="diaspora-grid">
+      <div class="d-card reveal">
+        <h3>Foto nach jedem Besuch</h3>
+        <p>Sie sehen aus Hamburg, Zürich oder Chicago, dass das Grab gepflegt ist — als wären Sie selbst dort gewesen.</p>
+      </div>
+      <div class="d-card reveal">
+        <h3>Bequem aus dem Ausland zahlen</h3>
+        <p>Zahlung per Kreditkarte oder PayPal, in Euro. Kein Konto in Österreich nötig, keine Überweisungssorgen.</p>
+      </div>
+      <div class="d-card reveal">
+        <h3>Wir sprechen Ihre Sprache</h3>
+        <p>Persönlicher Ansprechpartner auf Deutsch oder Englisch, der auf Ihre Zeitzone Rücksicht nimmt.</p>
+      </div>
+    </div>
+    <p class="d-en reveal">You live abroad and your family grave is in Vienna? We maintain it with care and send you a photo after every visit. Simply get in touch — in English or German.</p>
+    <div class="reveal" style="text-align:center;margin-top:30px">
+      <a href="#anfrage" class="btn" style="background:#fff;color:var(--green-deep);border-color:#fff">Grab aus dem Ausland anfragen</a>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section id="faq">
+  <div class="narrow">
+    <span class="tag reveal">Häufige Fragen</span>
+    <h2 class="reveal">Was Angehörige <em>oft wissen möchten.</em></h2>
+    <div style="margin-top:42px">
+      <div class="faq-item reveal"><button class="faq-q">Wie kann ich sicher sein, dass das Grab wirklich gepflegt wird?<span class="pm">+</span></button><div class="faq-a"><p>Nach jedem Pflegegang erhalten Sie ein Foto mit Datum und einer kurzen Notiz, was wir gemacht haben. So sehen Sie jederzeit den tatsächlichen Zustand — ohne selbst zum Friedhof fahren zu müssen.</p></div></div>
+      <div class="faq-item reveal"><button class="faq-q">Welche Friedhöfe betreuen Sie?<span class="pm">+</span></button><div class="faq-a"><p>Wir sind auf allen größeren Wiener Friedhöfen tätig, darunter der Zentralfriedhof, sowie auf den Friedhöfen im Umland. Nennen Sie uns einfach Ihren Friedhof in der Anfrage — wir bestätigen die Betreuung umgehend.</p></div></div>
+      <div class="faq-item reveal"><button class="faq-q">Bin ich langfristig gebunden?<span class="pm">+</span></button><div class="faq-a"><p>Nein. Unsere Pflege-Abos sind jährlich kündbar. Wenn Sie uns zuerst kennenlernen möchten, buchen Sie einen einzelnen Pflegegang ab €35 — ganz ohne Verpflichtung.</p></div></div>
+      <div class="faq-item reveal"><button class="faq-q">Was kostet die Grabpflege genau?<span class="pm">+</span></button><div class="faq-a"><p>Unsere Pakete starten bei €19 im Monat (€228 im Jahr) für die Basis-Pflege. Standard liegt bei €39, Premium bei €69 monatlich. Alle Preise sind Festpreise — keine versteckten Kosten. Material für Sonderbepflanzung weisen wir transparent aus.</p></div></div>
+      <div class="faq-item reveal"><button class="faq-q">Ich lebe im Ausland — wie läuft das ab?<span class="pm">+</span></button><div class="faq-a"><p>Sie nennen uns das Grab online, zahlen bequem per Karte oder PayPal in Euro und erhalten nach jedem Besuch ein Foto per E-Mail oder WhatsApp. Auf Wunsch kommunizieren wir auf Englisch. Mehr dazu im Abschnitt „Für Angehörige im Ausland".</p></div></div>
+      <div class="faq-item reveal"><button class="faq-q">Kümmern Sie sich auch um stark vernachlässigte Gräber?<span class="pm">+</span></button><div class="faq-a"><p>Ja. Für verwahrloste Gräber bieten wir eine einmalige Erst-Aufbereitung ab €140 an. Danach übernimmt ein Pflege-Abo die regelmäßige Betreuung, damit das Grab dauerhaft würdevoll bleibt.</p></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ANFRAGE -->
+<section id="anfrage" class="form-wrap">
+  <div class="narrow">
+    <span class="tag reveal">Unverbindliche Anfrage</span>
+    <h2 class="reveal">Erzählen Sie uns <em>von dem Grab.</em></h2>
+    <p class="section-lede reveal">Wir melden uns innerhalb eines Werktages persönlich bei Ihnen — mit einer klaren Empfehlung und einem Festpreis. Unverbindlich und kostenlos.</p>
+    <form id="anfrageForm" novalidate>
+      <div class="field"><label for="name">Ihr Name</label><input type="text" id="name" name="name" required placeholder="Vor- und Nachname"></div>
+      <div class="field"><label for="email">E-Mail</label><input type="email" id="email" name="email" required placeholder="name@beispiel.at"></div>
+      <div class="field"><label for="tel">Telefon (optional)</label><input type="tel" id="tel" name="tel" placeholder="+43 …"></div>
+      <div class="field"><label for="friedhof">Friedhof in Wien / Umland</label><input type="text" id="friedhof" name="friedhof" placeholder="z. B. Zentralfriedhof"></div>
+      <div class="field"><label for="paket">Gewünschtes Paket</label>
+        <select id="paket" name="paket">
+          <option>Noch unentschlossen — bitte beraten</option>
+          <option>Basis (€19/Monat)</option>
+          <option>Standard (€39/Monat)</option>
+          <option>Premium (€69/Monat)</option>
+          <option>Einzelner Pflegegang</option>
+        </select>
+      </div>
+      <div class="field"><label for="ort">Wo leben Sie?</label>
+        <select id="ort" name="ort">
+          <option>In Wien / Umland</option>
+          <option>Anderes Bundesland</option>
+          <option>Im Ausland (Diaspora-Service)</option>
+        </select>
+      </div>
+      <div class="field full"><label for="msg">Ihre Nachricht (optional)</label><textarea id="msg" name="msg" placeholder="Grabnummer, Wünsche, oder einfach Ihre Situation – wir hören zu."></textarea></div>
+      <div class="form-foot">
+        <small>Mit dem Absenden stimmen Sie der Verarbeitung Ihrer Daten zur Bearbeitung der Anfrage zu (DSGVO).</small>
+        <button type="submit" class="btn">Anfrage absenden</button>
+      </div>
+      <div class="ok" id="okMsg">Vielen Dank für Ihr Vertrauen. Wir haben Ihre Anfrage erhalten und melden uns innerhalb eines Werktages persönlich bei Ihnen.</div>
+    </form>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-top">
+      <div>
+        <div class="foot-brand">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none"><path d="M12 22V9" stroke="#A9CDB9" stroke-width="1.6" stroke-linecap="round"/><path d="M12 13C12 13 7.5 12.5 6 9C9.5 8 12 11 12 11C12 11 14.5 8 18 9C16.5 12.5 12 13 12 13Z" fill="#A9CDB9"/><path d="M12 8.5C12 8.5 9.8 7 10.4 4C13 4.4 12 8.5 12 8.5Z" fill="#A9CDB9"/></svg>
+          Ewig Grün
+        </div>
+        <p>Würdevolle Grabpflege in Wien und Umland — mit Foto-Nachweis nach jedem Pflegegang. Damit die Erinnerung gepflegt bleibt.</p>
+      </div>
+      <div class="foot-col">
+        <h4>Service</h4>
+        <a href="#ablauf">So funktioniert's</a>
+        <a href="#pakete">Pakete &amp; Preise</a>
+        <a href="#diaspora">Für Angehörige im Ausland</a>
+        <a href="#faq">Häufige Fragen</a>
+      </div>
+      <div class="foot-col">
+        <h4>Kontakt</h4>
+        <a href="#anfrage">Grab anfragen</a>
+        <a href="mailto:hallo@ewig-gruen.at">hallo@ewig-gruen.at</a>
+        <a href="tel:+431000000">+43 1 000 000 00</a>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span class="mono">© 2026 Ewig Grün · Grabpflege Wien</span>
+      <span>Impressum · Datenschutz · AGB <em style="opacity:.6">(Platzhalter — vor Live-Gang ergänzen)</em></span>
+    </div>
+  </div>
+</footer>
+
+<script>
+// FAQ accordion
+document.querySelectorAll('.faq-q').forEach(function(b){
+  b.addEventListener('click',function(){
+    var item=b.parentElement;
+    var open=item.classList.contains('open');
+    document.querySelectorAll('.faq-item').forEach(function(i){i.classList.remove('open')});
+    if(!open)item.classList.add('open');
+  });
+});
+// reveal on scroll
+var io=new IntersectionObserver(function(entries){
+  entries.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}});
+},{threshold:0.12,rootMargin:'0px 0px -40px 0px'});
+document.querySelectorAll('.reveal').forEach(function(el){io.observe(el)});
+// form (static demo handler)
+document.getElementById('anfrageForm').addEventListener('submit',function(ev){
+  ev.preventDefault();
+  var n=document.getElementById('name').value.trim();
+  var m=document.getElementById('email').value.trim();
+  if(!n||!m){alert('Bitte geben Sie Ihren Namen und Ihre E-Mail-Adresse an.');return;}
+  this.querySelectorAll('input,select,textarea,.form-foot').forEach(function(x){x.style.display='none'});
+  document.getElementById('okMsg').style.display='block';
+});
+</script>
+</body>
+</html>
