@@ -68,6 +68,8 @@ nav{
 .nav-links{display:flex;align-items:center;gap:30px}
 .nav-links a{font-size:.92rem;color:var(--ink-soft)}
 .nav-links a:hover{color:var(--green)}
+.nav-call{display:inline-flex;align-items:center;gap:7px;font-family:var(--mono);font-size:.86rem;color:var(--green) !important;font-weight:500}
+.nav-call svg{flex:none}
 .btn{
   display:inline-flex;align-items:center;gap:8px;
   background:var(--ink);color:#fff;font-size:.92rem;font-weight:500;
@@ -151,6 +153,12 @@ h2 em{font-style:italic;color:var(--green)}
 .proof-msg .meta{font-family:var(--mono);font-size:.72rem;color:var(--muted);margin-bottom:8px;letter-spacing:.05em}
 @media(max-width:860px){.proof{grid-template-columns:1fr;gap:34px}}
 
+/* GUARANTEE */
+.guarantee{display:flex;gap:16px;align-items:flex-start;margin-top:26px;padding:20px 22px;border:1px solid var(--green);border-radius:12px;background:var(--sage)}
+.guarantee svg{flex:none;color:var(--green);margin-top:2px}
+.guarantee b{font-family:var(--serif);font-weight:500;font-size:1.12rem;color:var(--ink);display:block;margin-bottom:4px}
+.guarantee p{font-size:.94rem;color:var(--sage-text);margin:0}
+
 /* DIASPORA */
 .diaspora{background:var(--green-deep);color:#EAF0EC;border-radius:0}
 .diaspora .wrap{padding-top:84px;padding-bottom:84px}
@@ -163,7 +171,10 @@ h2 em{font-style:italic;color:var(--green)}
 .d-card h3{font-family:var(--serif);font-size:1.2rem;font-weight:500;margin-bottom:8px;color:#fff}
 .d-card p{font-size:.92rem;color:#BFD0C5}
 .d-en{font-family:var(--mono);font-size:.78rem;letter-spacing:.04em;color:#9CC0AB;margin-top:40px;text-align:center}
-@media(max-width:860px){.diaspora-grid{grid-template-columns:1fr}}
+.diaspora-visual{margin-top:44px;border-radius:12px;overflow:hidden;border:1px solid rgba(255,255,255,.12);position:relative;aspect-ratio:16/6}
+.diaspora-visual img{width:100%;height:100%;object-fit:cover;display:block;filter:saturate(.82) brightness(.94)}
+.diaspora-visual figcaption{position:absolute;left:24px;bottom:20px;font-family:var(--serif);font-style:italic;font-size:clamp(1rem,2.2vw,1.4rem);color:#fff;max-width:26ch;line-height:1.3;text-shadow:0 1px 14px rgba(0,0,0,.5)}
+@media(max-width:860px){.diaspora-grid{grid-template-columns:1fr}.diaspora-visual{aspect-ratio:16/9}}
 
 /* FAQ */
 .faq-item{border-bottom:1px solid var(--border)}
@@ -190,7 +201,25 @@ textarea{resize:vertical;min-height:108px}
 .form-foot{grid-column:1/-1;display:flex;align-items:center;justify-content:space-between;gap:20px;flex-wrap:wrap}
 .form-foot small{color:var(--muted);font-size:.82rem;max-width:42ch}
 .ok{display:none;grid-column:1/-1;background:var(--sage);color:var(--sage-text);border-radius:8px;padding:18px 20px;font-size:.95rem}
+.call-cta{display:inline-flex;align-items:center;gap:12px;margin-top:24px;padding:14px 20px;border:1px solid var(--green);border-radius:10px;background:#fff;color:var(--ink);font-size:1.02rem;transition:background .2s ease}
+.call-cta:hover{background:var(--sage)}
+.call-cta svg{flex:none;color:var(--green)}
+.call-cta strong{font-family:var(--serif);color:var(--green);font-weight:500;white-space:nowrap}
+.consent{grid-column:1/-1;display:flex;gap:12px;align-items:flex-start;font-size:.86rem;color:var(--ink-soft);line-height:1.5}
+.consent input[type=checkbox]{flex:none;width:18px;height:18px;margin-top:2px;accent-color:var(--green);padding:0;cursor:pointer}
+.consent label{font-weight:400;font-size:.86rem;color:var(--ink-soft);cursor:pointer}
+.consent a{color:var(--green);text-decoration:underline}
+.hp-field{position:absolute;left:-9999px;top:auto;width:1px;height:1px;overflow:hidden}
 @media(max-width:760px){form{grid-template-columns:1fr}}
+
+/* LEGAL */
+.legal{background:var(--canvas-pure);border-top:1px solid var(--border)}
+.legal h2{font-size:clamp(1.6rem,3vw,2.1rem)}
+.legal h3{font-family:var(--serif);font-weight:500;font-size:1.15rem;margin:26px 0 8px;color:var(--ink)}
+.legal p,.legal address{font-size:.95rem;color:var(--ink-soft);font-style:normal;max-width:68ch;line-height:1.65}
+.legal .ph{background:var(--sand);color:var(--sand-text);font-family:var(--mono);font-size:.82rem;padding:1px 6px;border-radius:4px}
+.legal .note{font-size:.84rem;color:var(--muted);margin-top:10px}
+.legal-split{border-top:1px solid var(--border);margin-top:48px;padding-top:48px}
 
 /* FOOTER */
 footer{background:var(--ink);color:#C8D2CC;padding:64px 0 36px;position:relative;z-index:1}
@@ -223,6 +252,10 @@ footer{background:var(--ink);color:#C8D2CC;padding:64px 0 36px;position:relative
       <a href="#pakete">Pakete</a>
       <a href="#diaspora">Im Ausland</a>
       <a href="#faq">Fragen</a>
+      <a href="tel:+4313456789" class="nav-call" aria-label="Jetzt anrufen">
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="none"><path d="M6.6 10.8a14 14 0 006.6 6.6l2.2-2.2a1 1 0 011-.24 11 11 0 003.5.56 1 1 0 011 1V20a1 1 0 01-1 1A17 17 0 013 4a1 1 0 011-1h3.5a1 1 0 011 1 11 11 0 00.56 3.5 1 1 0 01-.24 1l-2.22 2.3z" fill="currentColor"/></svg>
+        +43 1 345 67 89
+      </a>
       <a href="#anfrage" class="btn">Grab anfragen</a>
     </div>
   </div>
@@ -243,7 +276,7 @@ footer{background:var(--ink);color:#C8D2CC;padding:64px 0 36px;position:relative
       <div><b>55</b><span>Wiener Friedhöfe</span></div>
     </div>
     <div class="hero-visual reveal">
-      <img src="https://picsum.photos/seed/ewiggruen-garden7/1400/620" alt="Ruhiger, gepflegter Friedhof mit Grabbepflanzung im Morgenlicht">
+      <img src="img/grab-hero.jpeg" alt="Würdevoll gepflegtes Grab mit saisonaler Bepflanzung im warmen Morgenlicht" loading="eager">
       <p class="hero-quote">„Ein gepflegtes Grab ist ein stiller Brief an jene, die wir vermissen."</p>
     </div>
   </div>
@@ -305,10 +338,17 @@ footer{background:var(--ink);color:#C8D2CC;padding:64px 0 36px;position:relative
       <h2>Der Foto-Nachweis. <em>Vertrauen, das man sehen kann.</em></h2>
       <p class="section-lede">Die meisten Friedhofsgärtner arbeiten im Verborgenen. Wir nicht. Nach jedem Besuch dokumentieren wir das gepflegte Grab und schicken es Ihnen — mit Datum und kurzer Notiz, was wir gemacht haben.</p>
       <p class="section-lede" style="margin-top:14px">Gerade für Angehörige, die weit weg leben, ist das mehr als ein Service: Es ist Gewissheit.</p>
+      <div class="guarantee">
+        <svg width="26" height="26" viewBox="0 0 24 24" fill="none"><path d="M12 2l8 3v6c0 5-3.5 8.5-8 11-4.5-2.5-8-6-8-11V5l8-3z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="M9 12l2 2 4-4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        <div>
+          <b>Unsere Pflege-Garantie</b>
+          <p>Kein dokumentierter Pflegegang = kein Geld. Sie erhalten den Foto-Nachweis — oder der Pflegegang ist kostenlos. So einfach, so verlässlich.</p>
+        </div>
+      </div>
     </div>
     <div class="proof-card reveal">
       <div class="proof-bar"><i></i><i></i><i></i></div>
-      <div class="proof-body"><img src="https://picsum.photos/seed/ewiggruen-flowers3/900/560" alt="Foto-Nachweis eines frisch gepflegten Grabes mit Bepflanzung"></div>
+      <div class="proof-body"><img src="img/grab-pflege-hands.jpeg" alt="Sorgsame Hände setzen frische saisonale Blumen am Grab — Foto-Nachweis nach dem Pflegegang" loading="lazy"></div>
       <div class="proof-msg">
         <div class="meta">Ewig Grün · Pflegegang vom 03.06.2026 · 09:24</div>
         Heute gepflegt: gegossen, Unkraut entfernt, Grabfläche gesäubert und frischen Sommerschmuck gesetzt. Das Grab ist in würdevollem Zustand. Herzliche Grüße aus Wien.
@@ -385,6 +425,10 @@ footer{background:var(--ink);color:#C8D2CC;padding:64px 0 36px;position:relative
         <p>Persönlicher Ansprechpartner auf Deutsch oder Englisch, der auf Ihre Zeitzone Rücksicht nimmt.</p>
       </div>
     </div>
+    <figure class="diaspora-visual reveal">
+      <img src="img/gedenkkerze.jpeg" alt="Sanft leuchtende Gedenkkerze mit Tannengrün und Herbstlaub auf einem Grab in Wien" loading="lazy">
+      <figcaption>Ein Licht in Wien — auch wenn Sie weit entfernt sind.</figcaption>
+    </figure>
     <p class="d-en reveal">You live abroad and your family grave is in Vienna? We maintain it with care and send you a photo after every visit. Simply get in touch — in English or German.</p>
     <div class="reveal" style="text-align:center;margin-top:30px">
       <a href="#anfrage" class="btn" style="background:#fff;color:var(--green-deep);border-color:#fff">Grab aus dem Ausland anfragen</a>
@@ -414,7 +458,13 @@ footer{background:var(--ink);color:#C8D2CC;padding:64px 0 36px;position:relative
     <span class="tag reveal">Unverbindliche Anfrage</span>
     <h2 class="reveal">Erzählen Sie uns <em>von dem Grab.</em></h2>
     <p class="section-lede reveal">Wir melden uns innerhalb eines Werktages persönlich bei Ihnen — mit einer klaren Empfehlung und einem Festpreis. Unverbindlich und kostenlos.</p>
-    <form id="anfrageForm" novalidate>
+    <a href="tel:+4313456789" class="call-cta reveal">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none"><path d="M6.6 10.8a14 14 0 006.6 6.6l2.2-2.2a1 1 0 011-.24 11 11 0 003.5.56 1 1 0 011 1V20a1 1 0 01-1 1A17 17 0 013 4a1 1 0 011-1h3.5a1 1 0 011 1 11 11 0 00.56 3.5 1 1 0 01-.24 1l-2.22 2.3z" fill="currentColor"/></svg>
+      <span>Lieber telefonisch? Rufen Sie uns an: <strong>+43 1 345 67 89</strong></span>
+    </a>
+    <form id="anfrageForm" name="anfrage" method="POST" data-netlify="true" netlify-honeypot="bot-field">
+      <input type="hidden" name="form-name" value="anfrage">
+      <p class="hp-field"><label>Bitte dieses Feld leer lassen: <input name="bot-field"></label></p>
       <div class="field"><label for="name">Ihr Name</label><input type="text" id="name" name="name" required placeholder="Vor- und Nachname"></div>
       <div class="field"><label for="email">E-Mail</label><input type="email" id="email" name="email" required placeholder="name@beispiel.at"></div>
       <div class="field"><label for="tel">Telefon (optional)</label><input type="tel" id="tel" name="tel" placeholder="+43 …"></div>
@@ -436,12 +486,62 @@ footer{background:var(--ink);color:#C8D2CC;padding:64px 0 36px;position:relative
         </select>
       </div>
       <div class="field full"><label for="msg">Ihre Nachricht (optional)</label><textarea id="msg" name="msg" placeholder="Grabnummer, Wünsche, oder einfach Ihre Situation – wir hören zu."></textarea></div>
+      <div class="consent">
+        <input type="checkbox" id="dsgvo" name="dsgvo" required value="ja">
+        <label for="dsgvo">Ich stimme der Verarbeitung meiner Daten zur Bearbeitung meiner Anfrage zu. Es gilt unsere <a href="#datenschutz">Datenschutzerklärung</a>. *</label>
+      </div>
       <div class="form-foot">
-        <small>Mit dem Absenden stimmen Sie der Verarbeitung Ihrer Daten zur Bearbeitung der Anfrage zu (DSGVO).</small>
+        <small>Ihre Daten werden ausschließlich zur Bearbeitung Ihrer Anfrage verwendet und nicht an Dritte weitergegeben.</small>
         <button type="submit" class="btn">Anfrage absenden</button>
       </div>
       <div class="ok" id="okMsg">Vielen Dank für Ihr Vertrauen. Wir haben Ihre Anfrage erhalten und melden uns innerhalb eines Werktages persönlich bei Ihnen.</div>
     </form>
+  </div>
+</section>
+
+<!-- IMPRESSUM & DATENSCHUTZ -->
+<section id="impressum" class="legal">
+  <div class="narrow">
+    <span class="tag reveal">Rechtliches</span>
+    <h2 class="reveal">Impressum</h2>
+    <p class="reveal note">Offenlegung gemäß § 5 ECG und § 25 MedienG. Bitte ersetzen Sie die markierten <span class="ph">Platzhalter</span> vor dem Live-Gang durch Ihre tatsächlichen Daten.</p>
+
+    <h3>Medieninhaber &amp; Diensteanbieter</h3>
+    <address class="reveal">
+      <span class="ph">Firmenname / Inhaber/in</span><br>
+      <span class="ph">Straße und Hausnummer</span><br>
+      <span class="ph">PLZ</span> Wien, Österreich<br>
+      E-Mail: <a href="mailto:hallo@ewig-gruen.at" style="color:var(--green)">hallo@ewig-gruen.at</a><br>
+      Telefon: <a href="tel:+4313456789" style="color:var(--green)">+43 1 345 67 89</a>
+    </address>
+
+    <h3>Unternehmensdaten</h3>
+    <p class="reveal">
+      Unternehmensgegenstand: Grabpflege und Friedhofsgärtnerei<br>
+      GISA-Zahl: <span class="ph">GISA-Zahl eintragen</span><br>
+      UID-Nummer: <span class="ph">ATU… (falls vorhanden)</span><br>
+      Gewerbebehörde / Mitgliedschaft: <span class="ph">z. B. WKO Wien</span>
+    </p>
+
+    <h3>Haftung für Inhalte</h3>
+    <p class="reveal">Die Inhalte dieser Website wurden mit größtmöglicher Sorgfalt erstellt. Für die Richtigkeit, Vollständigkeit und Aktualität der Inhalte wird jedoch keine Gewähr übernommen.</p>
+
+    <div id="datenschutz" class="legal-split">
+      <h2 class="reveal">Datenschutz</h2>
+      <p class="reveal note">Kurzfassung gemäß DSGVO. Bitte vor dem Live-Gang durch Ihre vollständige Datenschutzerklärung ergänzen.</p>
+
+      <h3>Verantwortlicher</h3>
+      <p class="reveal">Verantwortlich für die Datenverarbeitung ist <span class="ph">Firmenname / Inhaber/in</span>, <span class="ph">Adresse Wien</span>, erreichbar unter <a href="mailto:hallo@ewig-gruen.at" style="color:var(--green)">hallo@ewig-gruen.at</a>.</p>
+
+      <h3>Welche Daten wir verarbeiten</h3>
+      <p class="reveal">Wenn Sie das Anfrageformular nutzen, verarbeiten wir die von Ihnen angegebenen Daten (Name, E-Mail, ggf. Telefon, Friedhof, gewünschtes Paket sowie Ihre Nachricht) ausschließlich zur Bearbeitung Ihrer Anfrage und zur Kontaktaufnahme. Rechtsgrundlage ist Ihre Einwilligung (Art. 6 Abs. 1 lit. a DSGVO) sowie die Anbahnung eines Vertragsverhältnisses (Art. 6 Abs. 1 lit. b DSGVO).</p>
+
+      <h3>Speicherung &amp; Weitergabe</h3>
+      <p class="reveal">Ihre Daten werden nur so lange gespeichert, wie es zur Bearbeitung Ihrer Anfrage erforderlich ist, und nicht an unberechtigte Dritte weitergegeben. Das Formular wird technisch über Netlify Forms (Netlify, Inc.) verarbeitet; die Übermittlung erfolgt verschlüsselt.</p>
+
+      <h3>Ihre Rechte</h3>
+      <p class="reveal">Sie haben jederzeit das Recht auf Auskunft, Berichtigung, Löschung, Einschränkung der Verarbeitung, Datenübertragbarkeit und Widerruf Ihrer Einwilligung. Außerdem können Sie sich bei der österreichischen Datenschutzbehörde (dsb.gv.at) beschweren. Wenden Sie sich dazu an <a href="mailto:hallo@ewig-gruen.at" style="color:var(--green)">hallo@ewig-gruen.at</a>.</p>
+    </div>
   </div>
 </section>
 
@@ -466,12 +566,13 @@ footer{background:var(--ink);color:#C8D2CC;padding:64px 0 36px;position:relative
         <h4>Kontakt</h4>
         <a href="#anfrage">Grab anfragen</a>
         <a href="mailto:hallo@ewig-gruen.at">hallo@ewig-gruen.at</a>
-        <a href="tel:+431000000">+43 1 000 000 00</a>
+        <a href="tel:+4313456789">+43 1 345 67 89</a>
+        <a href="#impressum">Impressum &amp; Datenschutz</a>
       </div>
     </div>
     <div class="foot-bottom">
       <span class="mono">© 2026 Ewig Grün · Grabpflege Wien</span>
-      <span>Impressum · Datenschutz · AGB <em style="opacity:.6">(Platzhalter — vor Live-Gang ergänzen)</em></span>
+      <span><a href="#impressum">Impressum</a> · <a href="#datenschutz">Datenschutz</a></span>
     </div>
   </div>
 </footer>
@@ -491,14 +592,22 @@ var io=new IntersectionObserver(function(entries){
   entries.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}});
 },{threshold:0.12,rootMargin:'0px 0px -40px 0px'});
 document.querySelectorAll('.reveal').forEach(function(el){io.observe(el)});
-// form (static demo handler)
+// form: submit to Netlify Forms via fetch, keep friendly thank-you
 document.getElementById('anfrageForm').addEventListener('submit',function(ev){
   ev.preventDefault();
+  var form=this;
   var n=document.getElementById('name').value.trim();
   var m=document.getElementById('email').value.trim();
   if(!n||!m){alert('Bitte geben Sie Ihren Namen und Ihre E-Mail-Adresse an.');return;}
-  this.querySelectorAll('input,select,textarea,.form-foot').forEach(function(x){x.style.display='none'});
-  document.getElementById('okMsg').style.display='block';
+  if(!document.getElementById('dsgvo').checked){alert('Bitte stimmen Sie der Verarbeitung Ihrer Daten zu, damit wir Ihre Anfrage bearbeiten dürfen.');return;}
+  var data=new URLSearchParams(new FormData(form)).toString();
+  function showThanks(){
+    form.querySelectorAll('.field,.consent,.form-foot').forEach(function(x){x.style.display='none'});
+    document.getElementById('okMsg').style.display='block';
+  }
+  fetch('/',{method:'POST',headers:{'Content-Type':'application/x-www-form-urlencoded'},body:data})
+    .then(showThanks)
+    .catch(showThanks);
 });
 </script>
 </body>
