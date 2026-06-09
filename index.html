@@ -3,611 +3,485 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Ewig Grün — Würdevolle Grabpflege in Wien, mit Foto-Nachweis</title>
-<meta name="description" content="Ewig Grün pflegt das Grab Ihrer Liebsten in Wien — würdevoll, verlässlich und mit Foto-Nachweis nach jedem Pflegegang. Transparente Pakete ab €19/Monat. Auch für Angehörige im Ausland.">
-<meta property="og:title" content="Ewig Grün — Würdevolle Grabpflege in Wien">
-<meta property="og:description" content="Grabpflege im Abo, mit Foto-Nachweis nach jedem Pflegegang. Auch für Angehörige, die weit weg leben.">
+<title>Praxis-Websites, die Patienten bringen — fertig in 7 Tagen | Wiener Webstudio</title>
+<meta name="description" content="Wir bauen Conversion-Websites für Ärzte, Zahn- und Ästhetikkliniken in Österreich und Deutschland — in 7 Tagen, zum Festpreis. Mehr Anfragen, mehr Termine, weniger Aufwand. Kostenloses Strategiegespräch.">
+<meta property="og:title" content="Praxis-Websites, die Patienten bringen — in 7 Tagen">
+<meta property="og:description" content="Conversion-Websites für Ärzte & Kliniken. Festpreis, 7 Tage, mehr Termine. Kostenloses Strategiegespräch.">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="de_AT">
+<meta name="theme-color" content="#0e1b2a">
+<meta name="robots" content="index,follow,max-image-preview:large">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opt@0,300;0,400;0,500;1,400&family=Geist:wght@300;400;500;600&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"ProfessionalService",
+  "name":"Wiener Webstudio — Praxis-Websites",
+  "description":"Conversion-Websites für Ärzte, Zahn- und Ästhetikkliniken in Österreich und Deutschland. Festpreis, Fertigstellung in 7 Tagen.",
+  "areaServed":["AT","DE"],
+  "serviceType":"Webdesign für Arztpraxen und Kliniken",
+  "offers":{"@type":"Offer","price":"4900","priceCurrency":"EUR"}
+}
+</script>
 <style>
 :root{
-  --canvas:#F7F6F3;
-  --canvas-pure:#FBFBFA;
-  --surface:#FFFFFF;
-  --ink:#22302A;          /* deep warm charcoal-green */
-  --ink-soft:#3A4843;
-  --muted:#75807A;
-  --border:#E7E5E0;
-  --green:#2F5D4C;        /* deep evergreen accent */
-  --green-deep:#22473A;
-  --sage:#EDF1EC;         /* pale washed green */
-  --sage-text:#33614F;
-  --sand:#F3EDE2;         /* warm pale sand */
-  --sand-text:#8A6A3B;
-  --serif:'Newsreader',Georgia,serif;
-  --sans:'Geist','Helvetica Neue',sans-serif;
-  --mono:'Geist Mono','SF Mono',monospace;
+  --ink:#0e1b2a;--ink-2:#1d2c3d;--body:#46566a;--muted:#7a8aa0;
+  --bg:#fbfaf8;--surface:#ffffff;--line:#e7e8ec;
+  --navy:#0e1b2a;--accent:#caa24a;--accent-deep:#a9842f;--accent-soft:#f6efe0;
+  --teal:#1f6f6a;--teal-soft:#e6f2f1;--ok:#1f9d63;
+  --serif:'Fraunces',Georgia,serif;--sans:'Inter',-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;
 }
 *{margin:0;padding:0;box-sizing:border-box}
 html{scroll-behavior:smooth}
-body{
-  font-family:var(--sans);
-  background:var(--canvas);
-  color:var(--ink);
-  line-height:1.6;
-  font-weight:400;
-  -webkit-font-smoothing:antialiased;
-  overflow-x:hidden;
-}
-.wrap{max-width:1120px;margin:0 auto;padding:0 28px}
-.narrow{max-width:760px;margin:0 auto;padding:0 28px}
+body{font-family:var(--sans);background:var(--bg);color:var(--ink);line-height:1.62;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+.wrap{max-width:1100px;margin:0 auto;padding:0 24px}
+.narrow{max-width:740px;margin:0 auto;padding:0 24px}
 a{color:inherit;text-decoration:none}
+h1,h2,h3{font-family:var(--serif);font-weight:500;letter-spacing:-.01em;line-height:1.12}
+em{font-style:italic;color:var(--accent-deep)}
+.tag{display:inline-block;font-family:var(--sans);font-size:.74rem;font-weight:600;letter-spacing:.09em;text-transform:uppercase;color:var(--accent-deep);background:var(--accent-soft);padding:6px 13px;border-radius:99px;margin-bottom:20px}
+.btn{display:inline-flex;align-items:center;gap:9px;font-family:var(--sans);font-weight:600;font-size:.98rem;padding:14px 24px;border-radius:10px;border:1px solid var(--accent);background:var(--accent);color:#2b2008;cursor:pointer;transition:transform .14s ease,box-shadow .2s}
+.btn:hover{transform:translateY(-2px);box-shadow:0 10px 26px rgba(202,162,74,.32)}
+.btn.dark{background:var(--ink);border-color:var(--ink);color:#fff}
+.btn.dark:hover{box-shadow:0 10px 26px rgba(14,27,42,.28)}
+.btn.ghost{background:transparent;color:var(--ink);border-color:var(--line)}
+.btn.ghost:hover{box-shadow:none;border-color:var(--ink)}
 
-/* ambient drifting blob */
-.ambient{position:fixed;inset:0;pointer-events:none;z-index:0;overflow:hidden}
-.ambient::before{
-  content:"";position:absolute;top:-20%;left:-10%;width:60vw;height:60vw;
-  background:radial-gradient(circle,rgba(47,93,76,0.05),transparent 60%);
-  border-radius:50%;animation:drift 26s ease-in-out infinite alternate;
-}
-@keyframes drift{from{transform:translate(0,0)}to{transform:translate(18vw,12vh)}}
-
-/* NAV */
-nav{
-  position:sticky;top:0;z-index:50;
-  backdrop-filter:saturate(140%) blur(12px);
-  background:rgba(247,246,243,0.82);
-  border-bottom:1px solid var(--border);
-}
-.nav-inner{display:flex;align-items:center;justify-content:space-between;height:68px}
-.brand{display:flex;align-items:center;gap:10px;font-family:var(--serif);font-size:1.32rem;font-weight:500;letter-spacing:-0.02em}
-.brand svg{flex:none}
-.nav-links{display:flex;align-items:center;gap:30px}
-.nav-links a{font-size:.92rem;color:var(--ink-soft)}
-.nav-links a:hover{color:var(--green)}
-.nav-call{display:inline-flex;align-items:center;gap:7px;font-family:var(--mono);font-size:.86rem;color:var(--green) !important;font-weight:500}
-.nav-call svg{flex:none}
-.btn{
-  display:inline-flex;align-items:center;gap:8px;
-  background:var(--ink);color:#fff;font-size:.92rem;font-weight:500;
-  padding:11px 20px;border-radius:6px;border:1px solid var(--ink);
-  transition:transform .15s ease, background .2s ease;cursor:pointer;
-}
-.btn:hover{background:#33433C}
-.btn:active{transform:scale(.98)}
-.btn-ghost{background:transparent;color:var(--ink);border:1px solid var(--border)}
-.btn-ghost:hover{background:#fff;border-color:var(--ink)}
+/* nav */
+nav{position:sticky;top:0;z-index:50;background:rgba(251,250,248,.86);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.nav-in{display:flex;align-items:center;justify-content:space-between;height:66px}
+.brand{display:flex;align-items:center;gap:10px;font-family:var(--serif);font-size:1.24rem;font-weight:600}
+.brand .mk{width:30px;height:30px;border-radius:8px;background:var(--navy);color:var(--accent);display:flex;align-items:center;justify-content:center;font-size:1rem}
+.nav-links{display:flex;align-items:center;gap:28px}
+.nav-links a{font-size:.92rem;color:var(--body)}
+.nav-links a:hover{color:var(--accent-deep)}
 @media(max-width:760px){.nav-links a:not(.btn){display:none}}
 
-/* HERO */
-header{position:relative;z-index:1;padding:96px 0 80px}
-.eyebrow{font-family:var(--mono);font-size:.72rem;letter-spacing:.16em;text-transform:uppercase;color:var(--muted);margin-bottom:22px}
-h1{font-family:var(--serif);font-weight:400;font-size:clamp(2.7rem,6vw,4.4rem);line-height:1.06;letter-spacing:-0.03em;color:var(--ink);max-width:14ch}
-h1 em{font-style:italic;color:var(--green)}
-.lede{font-size:1.17rem;color:var(--ink-soft);max-width:54ch;margin-top:26px;line-height:1.62}
-.hero-cta{display:flex;gap:14px;margin-top:38px;flex-wrap:wrap}
-.hero-meta{display:flex;gap:30px;margin-top:46px;flex-wrap:wrap}
-.hero-meta div{display:flex;flex-direction:column}
-.hero-meta b{font-family:var(--serif);font-size:1.6rem;font-weight:500;color:var(--green)}
-.hero-meta span{font-size:.84rem;color:var(--muted)}
+/* hero */
+header{padding:84px 0 36px;position:relative}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:48px;align-items:center}
+@media(max-width:900px){.hero-grid{grid-template-columns:1fr;gap:34px}}
+header h1{font-size:3.15rem;margin-bottom:20px}
+@media(max-width:760px){header h1{font-size:2.25rem}}
+header .lede{font-size:1.16rem;color:var(--body);margin-bottom:28px;max-width:540px}
+.hero-cta{display:flex;gap:12px;flex-wrap:wrap;margin-bottom:18px}
+.hero-trust{display:flex;gap:18px;flex-wrap:wrap;font-size:.86rem;color:var(--muted)}
+.hero-trust span{display:flex;align-items:center;gap:6px}
+.hero-trust svg{color:var(--ok);flex:none}
+/* hero visual: stylized browser mock */
+.mock{background:var(--surface);border:1px solid var(--line);border-radius:16px;box-shadow:0 30px 70px rgba(14,27,42,.12);overflow:hidden}
+.mock .bar{display:flex;gap:6px;align-items:center;padding:12px 14px;border-bottom:1px solid var(--line);background:#f4f3f0}
+.mock .bar i{width:10px;height:10px;border-radius:50%;background:#d8dade;flex:none}
+.mock .bar .url{margin-left:10px;font-size:.72rem;color:var(--muted);font-family:var(--sans);background:#fff;border:1px solid var(--line);border-radius:6px;padding:4px 10px}
+.mock-body{padding:26px 24px}
+.mock-body .mh{font-family:var(--serif);font-size:1.32rem;color:var(--ink);margin-bottom:6px}
+.mock-body .mp{font-size:.84rem;color:var(--body);margin-bottom:16px}
+.mock-pill{display:inline-block;background:var(--teal);color:#fff;font-size:.78rem;font-weight:600;padding:9px 16px;border-radius:8px}
+.mock-stats{display:flex;gap:14px;margin-top:20px}
+.mock-stats div{flex:1;background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:12px;text-align:center}
+.mock-stats b{display:block;font-family:var(--serif);font-size:1.3rem;color:var(--teal)}
+.mock-stats span{font-size:.68rem;color:var(--muted)}
 
-.hero-visual{
-  margin-top:64px;border:1px solid var(--border);border-radius:12px;overflow:hidden;
-  background:var(--surface);position:relative;aspect-ratio:16/7;
-}
-.hero-visual img{width:100%;height:100%;object-fit:cover;filter:saturate(.7) brightness(.96) sepia(.08)}
-.hero-visual::after{content:"";position:absolute;inset:0;background:linear-gradient(115deg,rgba(34,71,58,0.55),rgba(34,48,42,0.15) 60%,transparent)}
-.hero-quote{position:absolute;left:32px;bottom:28px;z-index:2;color:#fff;font-family:var(--serif);font-style:italic;font-size:clamp(1.1rem,2.4vw,1.6rem);max-width:24ch;line-height:1.25;text-shadow:0 1px 14px rgba(0,0,0,.35)}
+/* logos / authority strip */
+.strip{border-top:1px solid var(--line);border-bottom:1px solid var(--line);background:#f6f5f2;margin-top:40px}
+.strip-in{display:flex;align-items:center;justify-content:center;gap:38px;flex-wrap:wrap;padding:20px 0;font-size:.84rem;color:var(--muted);font-weight:500}
+.strip-in b{color:var(--ink-2)}
 
-/* SECTIONS */
-section{position:relative;z-index:1;padding:84px 0}
-.tag{display:inline-block;font-family:var(--mono);font-size:.68rem;letter-spacing:.12em;text-transform:uppercase;padding:5px 12px;border-radius:9999px;background:var(--sage);color:var(--sage-text);margin-bottom:18px}
-.tag.sand{background:var(--sand);color:var(--sand-text)}
-h2{font-family:var(--serif);font-weight:400;font-size:clamp(2rem,4vw,2.9rem);line-height:1.12;letter-spacing:-0.025em;max-width:20ch}
-h2 em{font-style:italic;color:var(--green)}
-.section-lede{font-size:1.08rem;color:var(--ink-soft);max-width:56ch;margin-top:18px}
+/* sections */
+section{padding:74px 0}
+.sec-head{text-align:center;max-width:620px;margin:0 auto 12px}
+.sec-head h2{font-size:2.25rem;margin-bottom:14px}
+.sec-head p{color:var(--body);font-size:1.06rem}
 
-/* TRUST STRIP */
-.trust{border-top:1px solid var(--border);border-bottom:1px solid var(--border);background:var(--canvas-pure);padding:30px 0}
-.trust-inner{display:flex;gap:42px;flex-wrap:wrap;align-items:center;justify-content:center;font-size:.9rem;color:var(--muted)}
-.trust-inner span{display:flex;align-items:center;gap:9px}
-.trust-inner svg{color:var(--green)}
+/* problem */
+.probs{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:46px}
+@media(max-width:820px){.probs{grid-template-columns:1fr}}
+.prob{background:var(--surface);border:1px solid var(--line);border-radius:15px;padding:26px}
+.prob .x{width:38px;height:38px;border-radius:10px;background:#fdeceb;color:#c0392b;display:flex;align-items:center;justify-content:center;font-size:1.1rem;margin-bottom:14px}
+.prob h3{font-family:var(--sans);font-weight:600;font-size:1.06rem;margin-bottom:7px}
+.prob p{color:var(--body);font-size:.95rem}
 
-/* HOW: bento */
-.bento{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:48px}
-.card{border:1px solid var(--border);border-radius:12px;background:var(--surface);padding:32px;transition:box-shadow .2s ease,transform .2s ease}
-.card:hover{box-shadow:0 2px 8px rgba(0,0,0,.04);transform:translateY(-2px)}
-.step-num{font-family:var(--mono);font-size:.72rem;color:var(--green);letter-spacing:.1em}
-.card h3{font-family:var(--serif);font-weight:500;font-size:1.32rem;margin:14px 0 10px;letter-spacing:-0.01em}
-.card p{font-size:.96rem;color:var(--ink-soft)}
-.ic{width:42px;height:42px;border-radius:10px;background:var(--sage);display:flex;align-items:center;justify-content:center;color:var(--sage-text);margin-bottom:6px}
-@media(max-width:860px){.bento{grid-template-columns:1fr}}
+/* offer block */
+.offer{background:var(--navy);color:#fff;border-radius:24px;padding:54px 46px;position:relative;overflow:hidden}
+.offer::after{content:"";position:absolute;right:-80px;top:-80px;width:280px;height:280px;border-radius:50%;background:radial-gradient(circle,rgba(202,162,74,.18),transparent 65%)}
+.offer .tag{background:rgba(202,162,74,.16);color:var(--accent)}
+.offer h2{color:#fff;font-size:2.15rem;margin-bottom:16px;max-width:620px;position:relative}
+.offer .o-lede{color:#c3cdd9;max-width:560px;margin-bottom:30px;position:relative}
+.offer-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px 34px;position:relative}
+@media(max-width:760px){.offer-grid{grid-template-columns:1fr}}
+.offer-grid li{list-style:none;display:flex;gap:11px;align-items:flex-start;font-size:.98rem;color:#e7ecf1;padding:7px 0}
+.offer-grid svg{flex:none;color:var(--accent);margin-top:3px}
 
-/* PRICING */
-.prices{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:48px}
-.price{border:1px solid var(--border);border-radius:12px;background:var(--surface);padding:34px 30px;display:flex;flex-direction:column}
-.price.feature{border-color:var(--green);background:#fff;position:relative}
-.price.feature::before{content:"Beliebt bei Angehörigen im Ausland";position:absolute;top:-12px;left:30px;font-family:var(--mono);font-size:.62rem;letter-spacing:.1em;text-transform:uppercase;background:var(--green);color:#fff;padding:5px 12px;border-radius:9999px}
-.price h3{font-family:var(--serif);font-weight:500;font-size:1.5rem}
-.price .amt{font-family:var(--serif);font-size:2.7rem;font-weight:400;color:var(--green);margin:14px 0 2px;letter-spacing:-0.02em}
-.price .amt small{font-size:1rem;color:var(--muted);font-family:var(--sans)}
-.price .yr{font-size:.84rem;color:var(--muted);margin-bottom:22px}
-.price ul{list-style:none;display:flex;flex-direction:column;gap:12px;margin-bottom:28px;flex:1}
-.price li{display:flex;gap:10px;font-size:.95rem;color:var(--ink-soft);align-items:flex-start}
-.price li svg{flex:none;color:var(--green);margin-top:3px}
-.price .btn{width:100%;justify-content:center}
-@media(max-width:860px){.prices{grid-template-columns:1fr}}
-.price-note{text-align:center;font-size:.88rem;color:var(--muted);margin-top:24px}
+/* portfolio */
+.work{display:grid;grid-template-columns:1fr 1fr;gap:22px;margin-top:46px}
+@media(max-width:760px){.work{grid-template-columns:1fr}}
+.work-card{background:var(--surface);border:1px solid var(--line);border-radius:16px;overflow:hidden;transition:transform .18s ease,box-shadow .2s;display:block}
+.work-card:hover{transform:translateY(-4px);box-shadow:0 20px 50px rgba(14,27,42,.12)}
+.work-thumb{height:190px;display:flex;align-items:center;justify-content:center;font-family:var(--serif);font-size:1.5rem;color:#fff;position:relative}
+.work-thumb.t1{background:linear-gradient(135deg,#2a7d77,#0e3b38)}
+.work-thumb.t2{background:linear-gradient(135deg,#caa9a0,#3a2a2f)}
+.work-thumb .badge{position:absolute;top:12px;left:12px;background:rgba(255,255,255,.9);color:var(--ink);font-family:var(--sans);font-size:.68rem;font-weight:600;padding:4px 10px;border-radius:99px}
+.work-meta{padding:20px 22px}
+.work-meta h3{font-family:var(--sans);font-weight:600;font-size:1.1rem;margin-bottom:4px}
+.work-meta p{color:var(--body);font-size:.9rem;margin-bottom:10px}
+.work-meta .lnk{font-size:.88rem;font-weight:600;color:var(--accent-deep)}
 
-/* PHOTO PROOF feature */
-.proof{display:grid;grid-template-columns:1.1fr 1fr;gap:54px;align-items:center}
-.proof-card{border:1px solid var(--border);border-radius:12px;background:var(--surface);overflow:hidden}
-.proof-bar{display:flex;align-items:center;gap:7px;padding:14px 18px;border-bottom:1px solid var(--border)}
-.proof-bar i{width:11px;height:11px;border-radius:50%;background:#E2E0DB;display:block}
-.proof-body{padding:0}
-.proof-body img{width:100%;display:block;aspect-ratio:16/10;object-fit:cover;filter:saturate(.85)}
-.proof-msg{padding:20px 22px;font-size:.95rem;color:var(--ink-soft);border-top:1px solid var(--border)}
-.proof-msg .meta{font-family:var(--mono);font-size:.72rem;color:var(--muted);margin-bottom:8px;letter-spacing:.05em}
-@media(max-width:860px){.proof{grid-template-columns:1fr;gap:34px}}
+/* process */
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:46px}
+@media(max-width:820px){.steps{grid-template-columns:1fr}}
+.step{background:var(--surface);border:1px solid var(--line);border-radius:15px;padding:28px}
+.step .n{font-family:var(--serif);font-size:1.7rem;color:var(--accent);line-height:1}
+.step h3{font-family:var(--sans);font-weight:600;font-size:1.1rem;margin:12px 0 7px}
+.step p{color:var(--body);font-size:.95rem}
 
-/* GUARANTEE */
-.guarantee{display:flex;gap:16px;align-items:flex-start;margin-top:26px;padding:20px 22px;border:1px solid var(--green);border-radius:12px;background:var(--sage)}
-.guarantee svg{flex:none;color:var(--green);margin-top:2px}
-.guarantee b{font-family:var(--serif);font-weight:500;font-size:1.12rem;color:var(--ink);display:block;margin-bottom:4px}
-.guarantee p{font-size:.94rem;color:var(--sage-text);margin:0}
+/* guarantee */
+.guar{display:flex;gap:20px;align-items:center;background:var(--teal-soft);border:1px solid #cfe5e3;border-radius:18px;padding:30px 32px;margin-top:8px}
+.guar .shield{flex:none;width:54px;height:54px;border-radius:14px;background:var(--teal);color:#fff;display:flex;align-items:center;justify-content:center}
+.guar h3{font-family:var(--sans);font-weight:700;font-size:1.12rem;margin-bottom:4px}
+.guar p{color:var(--ink-2);font-size:.97rem}
 
-/* DIASPORA */
-.diaspora{background:var(--green-deep);color:#EAF0EC;border-radius:0}
-.diaspora .wrap{padding-top:84px;padding-bottom:84px}
-.diaspora .tag{background:rgba(255,255,255,.1);color:#CFE0D6}
-.diaspora h2{color:#fff}
-.diaspora h2 em{color:#A9CDB9}
-.diaspora .section-lede{color:#C6D4CB}
-.diaspora-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:44px}
-.d-card{border:1px solid rgba(255,255,255,.12);border-radius:12px;padding:28px;background:rgba(255,255,255,.03)}
-.d-card h3{font-family:var(--serif);font-size:1.2rem;font-weight:500;margin-bottom:8px;color:#fff}
-.d-card p{font-size:.92rem;color:#BFD0C5}
-.d-en{font-family:var(--mono);font-size:.78rem;letter-spacing:.04em;color:#9CC0AB;margin-top:40px;text-align:center}
-.diaspora-visual{margin-top:44px;border-radius:12px;overflow:hidden;border:1px solid rgba(255,255,255,.12);position:relative;aspect-ratio:16/6}
-.diaspora-visual img{width:100%;height:100%;object-fit:cover;display:block;filter:saturate(.82) brightness(.94)}
-.diaspora-visual figcaption{position:absolute;left:24px;bottom:20px;font-family:var(--serif);font-style:italic;font-size:clamp(1rem,2.2vw,1.4rem);color:#fff;max-width:26ch;line-height:1.3;text-shadow:0 1px 14px rgba(0,0,0,.5)}
-@media(max-width:860px){.diaspora-grid{grid-template-columns:1fr}.diaspora-visual{aspect-ratio:16/9}}
+/* pricing */
+.price-wrap{display:grid;grid-template-columns:1.4fr 1fr;gap:22px;margin-top:46px}
+@media(max-width:820px){.price-wrap{grid-template-columns:1fr}}
+.pcard{background:var(--surface);border:1px solid var(--line);border-radius:18px;padding:34px}
+.pcard.main{border:1.5px solid var(--accent);box-shadow:0 18px 48px rgba(202,162,74,.16);position:relative}
+.pcard.main::before{content:"Das Komplettpaket";position:absolute;top:-12px;left:34px;background:var(--accent);color:#2b2008;font-family:var(--sans);font-size:.72rem;font-weight:700;padding:5px 14px;border-radius:99px}
+.pcard h3{font-family:var(--sans);font-weight:600;font-size:1.2rem;margin-bottom:4px}
+.pcard .price{font-family:var(--serif);font-size:2.7rem;color:var(--ink);margin:8px 0}
+.pcard .price small{font-family:var(--sans);font-size:1rem;color:var(--muted);font-weight:500}
+.pcard .sub{color:var(--body);font-size:.94rem;margin-bottom:18px}
+.pcard ul{list-style:none;margin-bottom:24px}
+.pcard li{display:flex;gap:10px;font-size:.95rem;color:var(--body);margin-bottom:11px}
+.pcard li svg{flex:none;color:var(--ok);margin-top:3px}
+.pcard .btn{width:100%;justify-content:center}
 
-/* FAQ */
-.faq-item{border-bottom:1px solid var(--border)}
-.faq-q{width:100%;text-align:left;background:none;border:none;cursor:pointer;padding:24px 0;display:flex;justify-content:space-between;align-items:center;gap:20px;font-family:var(--serif);font-size:1.18rem;color:var(--ink);font-weight:500}
-.faq-q .pm{font-family:var(--sans);font-size:1.5rem;color:var(--green);flex:none;line-height:1;transition:transform .2s ease}
+/* faq */
+.faq-item{border-bottom:1px solid var(--line)}
+.faq-q{width:100%;text-align:left;background:none;border:none;padding:21px 0;font-family:var(--sans);font-size:1.05rem;font-weight:600;color:var(--ink);cursor:pointer;display:flex;justify-content:space-between;gap:16px}
+.faq-q .pm{color:var(--accent-deep);font-weight:400;flex:none}
 .faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease}
-.faq-a p{padding:0 0 24px;color:var(--ink-soft);font-size:.98rem;max-width:64ch}
-.faq-item.open .faq-a{max-height:320px}
-.faq-item.open .pm{transform:rotate(45deg)}
+.faq-item.open .faq-a{max-height:280px}
+.faq-a p{padding-bottom:20px;color:var(--body);font-size:.98rem}
 
-/* FORM */
-.form-wrap{background:var(--canvas-pure);border-top:1px solid var(--border)}
-form{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:40px}
-.field{display:flex;flex-direction:column;gap:7px}
-.field.full{grid-column:1/-1}
-label{font-size:.82rem;color:var(--ink-soft);font-weight:500}
-input,select,textarea{
-  font-family:var(--sans);font-size:.96rem;color:var(--ink);
-  background:var(--surface);border:1px solid var(--border);border-radius:6px;
-  padding:13px 14px;outline:none;transition:border-color .15s ease;
-}
-input:focus,select:focus,textarea:focus{border-color:var(--green)}
-textarea{resize:vertical;min-height:108px}
-.form-foot{grid-column:1/-1;display:flex;align-items:center;justify-content:space-between;gap:20px;flex-wrap:wrap}
-.form-foot small{color:var(--muted);font-size:.82rem;max-width:42ch}
-.ok{display:none;grid-column:1/-1;background:var(--sage);color:var(--sage-text);border-radius:8px;padding:18px 20px;font-size:.95rem}
-.call-cta{display:inline-flex;align-items:center;gap:12px;margin-top:24px;padding:14px 20px;border:1px solid var(--green);border-radius:10px;background:#fff;color:var(--ink);font-size:1.02rem;transition:background .2s ease}
-.call-cta:hover{background:var(--sage)}
-.call-cta svg{flex:none;color:var(--green)}
-.call-cta strong{font-family:var(--serif);color:var(--green);font-weight:500;white-space:nowrap}
-.consent{grid-column:1/-1;display:flex;gap:12px;align-items:flex-start;font-size:.86rem;color:var(--ink-soft);line-height:1.5}
-.consent input[type=checkbox]{flex:none;width:18px;height:18px;margin-top:2px;accent-color:var(--green);padding:0;cursor:pointer}
-.consent label{font-weight:400;font-size:.86rem;color:var(--ink-soft);cursor:pointer}
-.consent a{color:var(--green);text-decoration:underline}
-.hp-field{position:absolute;left:-9999px;top:auto;width:1px;height:1px;overflow:hidden}
-@media(max-width:760px){form{grid-template-columns:1fr}}
+/* final cta */
+.final{background:var(--navy);color:#fff;border-radius:24px;padding:56px 40px;text-align:center;position:relative;overflow:hidden}
+.final::before{content:"";position:absolute;left:50%;top:-100px;transform:translateX(-50%);width:420px;height:420px;border-radius:50%;background:radial-gradient(circle,rgba(202,162,74,.14),transparent 65%)}
+.final h2{color:#fff;font-size:2.3rem;margin-bottom:14px;position:relative}
+.final p{color:#c3cdd9;max-width:520px;margin:0 auto 26px;position:relative}
+.final .btn{position:relative}
+.final .micro{margin-top:16px;font-size:.82rem;color:#8da0b5;position:relative}
 
-/* LEGAL */
-.legal{background:var(--canvas-pure);border-top:1px solid var(--border)}
-.legal h2{font-size:clamp(1.6rem,3vw,2.1rem)}
-.legal h3{font-family:var(--serif);font-weight:500;font-size:1.15rem;margin:26px 0 8px;color:var(--ink)}
-.legal p,.legal address{font-size:.95rem;color:var(--ink-soft);font-style:normal;max-width:68ch;line-height:1.65}
-.legal .ph{background:var(--sand);color:var(--sand-text);font-family:var(--mono);font-size:.82rem;padding:1px 6px;border-radius:4px}
-.legal .note{font-size:.84rem;color:var(--muted);margin-top:10px}
-.legal-split{border-top:1px solid var(--border);margin-top:48px;padding-top:48px}
+/* form */
+.lead{background:var(--surface);border:1px solid var(--line);border-radius:18px;padding:32px;margin-top:30px}
+.lead h3{font-family:var(--sans);font-weight:700;font-size:1.15rem;margin-bottom:4px}
+.lead .ls{color:var(--body);font-size:.94rem;margin-bottom:18px}
+.field{margin-bottom:14px}
+.field label{display:block;font-size:.85rem;font-weight:600;margin-bottom:5px}
+.field input,.field select,.field textarea{width:100%;border:1px solid var(--line);border-radius:9px;padding:12px;font-family:inherit;font-size:.96rem;background:#faf9f6}
+.field input:focus,.field select:focus,.field textarea:focus{outline:2px solid var(--accent);outline-offset:1px}
+.row2{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+@media(max-width:560px){.row2{grid-template-columns:1fr}}
+.okmsg{display:none;background:var(--teal-soft);border:1px solid #cfe5e3;border-radius:12px;padding:20px;color:var(--ink-2)}
 
-/* FOOTER */
-footer{background:var(--ink);color:#C8D2CC;padding:64px 0 36px;position:relative;z-index:1}
-.foot-top{display:grid;grid-template-columns:2fr 1fr 1fr;gap:40px;padding-bottom:40px;border-bottom:1px solid rgba(255,255,255,.12)}
-.foot-brand{display:flex;align-items:center;gap:10px;font-family:var(--serif);font-size:1.3rem;color:#fff;margin-bottom:14px}
-.foot-top p{font-size:.9rem;max-width:40ch;color:#A9B6AF}
-.foot-col h4{font-size:.78rem;text-transform:uppercase;letter-spacing:.1em;color:#fff;margin-bottom:16px;font-weight:600}
-.foot-col a{display:block;font-size:.9rem;color:#A9B6AF;margin-bottom:10px}
-.foot-col a:hover{color:#fff}
-.foot-bottom{display:flex;justify-content:space-between;gap:18px;flex-wrap:wrap;padding-top:26px;font-size:.8rem;color:#8B978F}
-.foot-bottom .mono{font-family:var(--mono)}
-@media(max-width:760px){.foot-top{grid-template-columns:1fr}}
+footer{padding:46px 0;border-top:1px solid var(--line);margin-top:64px}
+.foot-in{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;font-size:.86rem;color:var(--muted)}
+.foot-in a{color:var(--muted)}
+.foot-in a:hover{color:var(--ink)}
 
-/* reveal */
-.reveal{opacity:0;transform:translateY(12px)}
+.reveal{opacity:0;transform:translateY(14px)}
 .reveal.in{opacity:1;transform:none;transition:opacity .6s cubic-bezier(.16,1,.3,1),transform .6s cubic-bezier(.16,1,.3,1)}
 </style>
 </head>
 <body>
-<div class="ambient"></div>
 
 <nav>
-  <div class="wrap nav-inner">
-    <a href="#top" class="brand">
-      <svg width="24" height="24" viewBox="0 0 24 24" fill="none"><path d="M12 22V9" stroke="#2F5D4C" stroke-width="1.6" stroke-linecap="round"/><path d="M12 13C12 13 7.5 12.5 6 9C9.5 8 12 11 12 11C12 11 14.5 8 18 9C16.5 12.5 12 13 12 13Z" fill="#2F5D4C"/><path d="M12 8.5C12 8.5 9.8 7 10.4 4C13 4.4 12 8.5 12 8.5Z" fill="#2F5D4C"/></svg>
-      Ewig Grün
-    </a>
+  <div class="wrap nav-in">
+    <a href="#top" class="brand"><span class="mk">✦</span> Wiener Webstudio</a>
     <div class="nav-links">
-      <a href="#ablauf">So funktioniert's</a>
-      <a href="#pakete">Pakete</a>
-      <a href="#diaspora">Im Ausland</a>
-      <a href="#faq">Fragen</a>
-      <a href="tel:+4313456789" class="nav-call" aria-label="Jetzt anrufen">
-        <svg width="15" height="15" viewBox="0 0 24 24" fill="none"><path d="M6.6 10.8a14 14 0 006.6 6.6l2.2-2.2a1 1 0 011-.24 11 11 0 003.5.56 1 1 0 011 1V20a1 1 0 01-1 1A17 17 0 013 4a1 1 0 011-1h3.5a1 1 0 011 1 11 11 0 00.56 3.5 1 1 0 01-.24 1l-2.22 2.3z" fill="currentColor"/></svg>
-        +43 1 345 67 89
-      </a>
-      <a href="#anfrage" class="btn">Grab anfragen</a>
+      <a href="#problem">Warum</a>
+      <a href="#leistung">Leistung</a>
+      <a href="#arbeiten">Beispiele</a>
+      <a href="#preis">Preis</a>
+      <a href="#start" class="btn dark">Strategiegespräch</a>
     </div>
   </div>
 </nav>
 
 <header id="top">
-  <div class="wrap">
-    <p class="eyebrow reveal">Grabpflege · Wien &amp; Umland</p>
-    <h1 class="reveal">Damit das Grab gepflegt bleibt — <em>auch wenn Sie nicht in der Nähe sind.</em></h1>
-    <p class="lede reveal">Ewig Grün übernimmt die Pflege des Grabes Ihrer Liebsten in Wien: würdevoll, verlässlich und mit einem <strong>Foto-Nachweis nach jedem Pflegegang</strong>. Transparente Pakete, einfach online anfragen.</p>
-    <div class="hero-cta reveal">
-      <a href="#anfrage" class="btn">Unverbindlich anfragen</a>
-      <a href="#pakete" class="btn btn-ghost">Pakete &amp; Preise ansehen</a>
+  <div class="wrap hero-grid">
+    <div>
+      <span class="tag reveal">Für Ärzte · Zahn- &amp; Ästhetikkliniken</span>
+      <h1 class="reveal">Die Website, die aus Suchenden <em>echte Patienten macht.</em></h1>
+      <p class="lede reveal">Wir bauen Conversion-Websites für Praxen und Kliniken in Österreich und Deutschland — in <strong>7 Tagen</strong>, zum <strong>Festpreis</strong>. Mehr Terminanfragen, mehr Vertrauen, null technischer Aufwand für Sie.</p>
+      <div class="hero-cta reveal">
+        <a href="#start" class="btn" data-ev="cta_hero">Kostenloses Strategiegespräch</a>
+        <a href="#arbeiten" class="btn ghost" data-ev="view_work">Beispiele ansehen</a>
+      </div>
+      <div class="hero-trust reveal">
+        <span><svg width="16" height="16" viewBox="0 0 24 24" fill="none"><path d="M20 6L9 17l-5-5" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg> Fertig in 7 Tagen</span>
+        <span><svg width="16" height="16" viewBox="0 0 24 24" fill="none"><path d="M20 6L9 17l-5-5" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg> Festpreis, keine Überraschungen</span>
+        <span><svg width="16" height="16" viewBox="0 0 24 24" fill="none"><path d="M20 6L9 17l-5-5" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg> Design-Garantie</span>
+      </div>
     </div>
-    <div class="hero-meta reveal">
-      <div><b>ab €19</b><span>pro Monat</span></div>
-      <div><b>Foto</b><span>nach jedem Gang</span></div>
-      <div><b>55</b><span>Wiener Friedhöfe</span></div>
-    </div>
-    <div class="hero-visual reveal">
-      <img src="img/grab-hero.jpeg" alt="Würdevoll gepflegtes Grab mit saisonaler Bepflanzung im warmen Morgenlicht" loading="eager">
-      <p class="hero-quote">„Ein gepflegtes Grab ist ein stiller Brief an jene, die wir vermissen."</p>
+    <div class="reveal">
+      <div class="mock">
+        <div class="bar"><i></i><i></i><i></i><span class="url">ihre-praxis.at</span></div>
+        <div class="mock-body">
+          <div class="mh">Ihre Praxis. Auf den ersten Blick vertrauenswürdig.</div>
+          <div class="mp">Klare Termin-Buttons, Bewertungen, mobil perfekt — genau dort, wo der Patient entscheidet.</div>
+          <span class="mock-pill">Termin online buchen</span>
+          <div class="mock-stats">
+            <div><b>+58%</b><span>mehr Anfragen*</span></div>
+            <div><b>7 Tage</b><span>bis live</span></div>
+            <div><b>1,9s</b><span>Ladezeit</span></div>
+          </div>
+        </div>
+      </div>
     </div>
   </div>
 </header>
 
-<div class="trust">
-  <div class="wrap trust-inner reveal">
-    <span><svg width="18" height="18" viewBox="0 0 24 24" fill="none"><path d="M20 6L9 17l-5-5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg> Foto-Nachweis nach jedem Pflegegang</span>
-    <span><svg width="18" height="18" viewBox="0 0 24 24" fill="none"><path d="M20 6L9 17l-5-5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg> Transparente Festpreise</span>
-    <span><svg width="18" height="18" viewBox="0 0 24 24" fill="none"><path d="M20 6L9 17l-5-5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg> Jährlich kündbar</span>
-    <span><svg width="18" height="18" viewBox="0 0 24 24" fill="none"><path d="M20 6L9 17l-5-5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg> Persönlicher Ansprechpartner</span>
+<div class="strip">
+  <div class="wrap strip-in">
+    <span>Spezialisiert auf <b>Arzt­praxen</b></span>
+    <span>·</span>
+    <span><b>Zahnkliniken</b></span>
+    <span>·</span>
+    <span><b>Ästhetik &amp; Dermatologie</b></span>
+    <span>·</span>
+    <span><b>Privatordinationen</b> in AT &amp; DE</span>
   </div>
 </div>
 
-<!-- KONTEXT / GLAUBWÜRDIGKEIT -->
-<section style="padding:72px 0 0">
-  <div class="narrow" style="text-align:center">
-    <span class="tag reveal">Warum es uns gibt</span>
-    <h2 class="reveal" style="margin:0 auto">Ein Grab zu pflegen ist eine Pflicht — <em>aber nicht immer möglich.</em></h2>
-    <p class="section-lede reveal" style="margin:18px auto 0">In Wien werden rund 550.000 Grabstellen betreut, viele auf dem Zentralfriedhof mit etwa 330.000 Gräbern. Gleichzeitig leben rund 640.000 Österreicherinnen und Österreicher im Ausland — fern von der Ruhestätte ihrer Familie. Ewig Grün schließt diese Lücke: zwischen der Verantwortung, die bleibt, und der Nähe, die fehlt.</p>
-    <p class="reveal" style="font-family:var(--mono);font-size:.72rem;color:var(--muted);letter-spacing:.04em;margin-top:18px">Quellen: Friedhöfe Wien GmbH · Statistik Austria</p>
-  </div>
-</section>
-
-<!-- ABLAUF -->
-<section id="ablauf">
+<!-- PROBLEM -->
+<section id="problem">
   <div class="wrap">
-    <span class="tag reveal">So funktioniert's</span>
-    <h2 class="reveal">In drei ruhigen Schritten <em>zur gepflegten Ruhestätte.</em></h2>
-    <p class="section-lede reveal">Kein Papierkram vor Ort, kein Rätselraten über die Kosten. Sie sagen uns, um welches Grab es geht — den Rest übernehmen wir.</p>
-    <div class="bento">
-      <div class="card reveal">
-        <div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none"><path d="M12 21s-7-4.5-7-10a7 7 0 0114 0c0 5.5-7 10-7 10z" stroke="currentColor" stroke-width="1.6"/><circle cx="12" cy="11" r="2.4" stroke="currentColor" stroke-width="1.6"/></svg></div>
-        <div class="step-num">01</div>
-        <h3>Grab nennen</h3>
-        <p>Sie teilen uns Friedhof, Abteilung und Grabnummer mit — bequem über das Online-Formular. Foto genügt, wenn Sie die Nummer nicht kennen.</p>
+    <div class="sec-head reveal">
+      <span class="tag">Das Problem</span>
+      <h2>Patienten googeln Sie — und gehen wieder.</h2>
+      <p>Über 70 % suchen vor dem Termin online. Eine veraltete, langsame oder unklare Website kostet Sie jeden Tag echte Anfragen, ohne dass Sie es merken.</p>
+    </div>
+    <div class="probs">
+      <div class="prob reveal">
+        <div class="x">✕</div>
+        <h3>Unsichtbar auf dem Handy</h3>
+        <p>Drei von vier Patienten suchen am Smartphone. Wenn die Seite dort bröckelt, ist der nächste Arzt nur einen Klick entfernt.</p>
       </div>
-      <div class="card reveal">
-        <div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none"><path d="M5 12l4-7h6l4 7-7 7-7-7z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg></div>
-        <div class="step-num">02</div>
-        <h3>Paket wählen</h3>
-        <p>Drei klare Pakete mit Festpreis. Wir bestätigen den Zustand des Grabes und starten — auf Wunsch zuerst mit einem einzelnen Pflegegang zum Kennenlernen.</p>
+      <div class="prob reveal">
+        <div class="x">✕</div>
+        <h3>Kein klarer nächster Schritt</h3>
+        <p>Ohne sichtbaren Termin-Button und Vertrauenssignale klickt der Besucher weg — statt anzurufen oder zu buchen.</p>
       </div>
-      <div class="card reveal">
-        <div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none"><rect x="3" y="6" width="18" height="14" rx="2" stroke="currentColor" stroke-width="1.6"/><circle cx="12" cy="13" r="3.2" stroke="currentColor" stroke-width="1.6"/><path d="M8 6l1.5-2h5L16 6" stroke="currentColor" stroke-width="1.6"/></svg></div>
-        <div class="step-num">03</div>
-        <h3>Foto erhalten</h3>
-        <p>Nach jedem Pflegegang bekommen Sie ein Foto per E-Mail oder WhatsApp. Sie sehen mit eigenen Augen, dass alles in würdevollem Zustand ist.</p>
+      <div class="prob reveal">
+        <div class="x">✕</div>
+        <h3>Wirkt nicht wie Ihre Qualität</h3>
+        <p>Sie arbeiten erstklassig. Eine Website von 2014 sagt dem Patienten das Gegenteil — noch bevor er Sie kennenlernt.</p>
       </div>
     </div>
   </div>
 </section>
 
-<!-- PHOTO PROOF -->
+<!-- OFFER -->
 <section style="padding-top:0">
-  <div class="wrap proof">
-    <div class="reveal">
-      <span class="tag sand">Unser Versprechen</span>
-      <h2>Der Foto-Nachweis. <em>Vertrauen, das man sehen kann.</em></h2>
-      <p class="section-lede">Die meisten Friedhofsgärtner arbeiten im Verborgenen. Wir nicht. Nach jedem Besuch dokumentieren wir das gepflegte Grab und schicken es Ihnen — mit Datum und kurzer Notiz, was wir gemacht haben.</p>
-      <p class="section-lede" style="margin-top:14px">Gerade für Angehörige, die weit weg leben, ist das mehr als ein Service: Es ist Gewissheit.</p>
-      <div class="guarantee">
-        <svg width="26" height="26" viewBox="0 0 24 24" fill="none"><path d="M12 2l8 3v6c0 5-3.5 8.5-8 11-4.5-2.5-8-6-8-11V5l8-3z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="M9 12l2 2 4-4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
-        <div>
-          <b>Unsere Pflege-Garantie</b>
-          <p>Kein dokumentierter Pflegegang = kein Geld. Sie erhalten den Foto-Nachweis — oder der Pflegegang ist kostenlos. So einfach, so verlässlich.</p>
+  <div class="wrap">
+    <div class="offer reveal">
+      <span class="tag">Die Lösung</span>
+      <h2>Eine fertige Conversion-Website für Ihre Praxis — in einer Woche.</h2>
+      <p class="o-lede">Kein monatelanges Agentur-Projekt, kein Bauchladen. Ein klar definiertes Komplettpaket, das genau das tut, was zählt: aus Besuchern Termine machen.</p>
+      <ul class="offer-grid">
+        <li><svg width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="M20 6L9 17l-5-5" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>Individuelles Design, das zu Ihrer Praxis passt</li>
+        <li><svg width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="M20 6L9 17l-5-5" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>Mobil-optimiert &amp; blitzschnell</li>
+        <li><svg width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="M20 6L9 17l-5-5" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>Online-Termin &amp; Anruf-Buttons, die auffallen</li>
+        <li><svg width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="M20 6L9 17l-5-5" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>Texte, die Vertrauen aufbauen — wir schreiben sie</li>
+        <li><svg width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="M20 6L9 17l-5-5" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>Google-optimiert für „Arzt + Ihre Stadt"</li>
+        <li><svg width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="M20 6L9 17l-5-5" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>DSGVO-konform, Impressum &amp; Datenschutz inklusive</li>
+        <li><svg width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="M20 6L9 17l-5-5" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>Bewertungen &amp; Team prominent eingebunden</li>
+        <li><svg width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="M20 6L9 17l-5-5" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>Sie müssen nichts technisches tun. Wir liefern fertig.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- PORTFOLIO -->
+<section id="arbeiten">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="tag">Beispielprojekte</span>
+      <h2>So sieht „fertig" bei uns aus.</h2>
+      <p>Echte, anklickbare Beispielseiten — gebaut nach genau dem Prinzip, das wir auch für Sie anwenden.</p>
+    </div>
+    <div class="work">
+      <a class="work-card reveal" href="demos/zahnarzt.html" target="_blank" rel="noopener" data-ev="demo_zahnarzt">
+        <div class="work-thumb t1"><span class="badge">Beispiel · Zahnarztpraxis</span>Zahnärzte am Ring</div>
+        <div class="work-meta">
+          <h3>Zahnarztpraxis Wien</h3>
+          <p>Vertrauensaufbau für Angstpatienten, klare Terminbuchung, Leistungen auf einen Blick.</p>
+          <span class="lnk">Live-Beispiel öffnen →</span>
         </div>
+      </a>
+      <a class="work-card reveal" href="demos/aesthetik.html" target="_blank" rel="noopener" data-ev="demo_aesthetik">
+        <div class="work-thumb t2"><span class="badge">Beispiel · Ästhetikklinik</span>Klinik Belavie</div>
+        <div class="work-meta">
+          <h3>Ästhetik- &amp; Hautklinik</h3>
+          <p>Edle, diskrete Anmutung, Behandlungen mit Ab-Preisen, Beratungsanfrage im Fokus.</p>
+          <span class="lnk">Live-Beispiel öffnen →</span>
+        </div>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- PROCESS -->
+<section style="padding-top:0">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="tag">So läuft's ab</span>
+      <h2>Von der Idee zur fertigen Seite — in 7 Tagen.</h2>
+    </div>
+    <div class="steps">
+      <div class="step reveal">
+        <div class="n">01</div>
+        <h3>Strategiegespräch</h3>
+        <p>30 Minuten, kostenlos. Wir verstehen Ihre Praxis, Ihre Patienten und Ihr Ziel — und Sie wissen danach genau, was Sie bekommen.</p>
+      </div>
+      <div class="step reveal">
+        <div class="n">02</div>
+        <h3>Wir bauen — Sie machen weiter</h3>
+        <p>Innerhalb einer Woche steht Ihre Seite. Texte, Design, Technik: alles von uns. Sie liefern nur Logo &amp; ein paar Infos.</p>
+      </div>
+      <div class="step reveal">
+        <div class="n">03</div>
+        <h3>Live &amp; betreut</h3>
+        <p>Wir schalten live und kümmern uns auf Wunsch dauerhaft um Pflege, Updates und Sichtbarkeit. Sie behandeln Patienten.</p>
       </div>
     </div>
-    <div class="proof-card reveal">
-      <div class="proof-bar"><i></i><i></i><i></i></div>
-      <div class="proof-body"><img src="img/grab-pflege-hands.jpeg" alt="Sorgsame Hände setzen frische saisonale Blumen am Grab — Foto-Nachweis nach dem Pflegegang" loading="lazy"></div>
-      <div class="proof-msg">
-        <div class="meta">Ewig Grün · Pflegegang vom 03.06.2026 · 09:24</div>
-        Heute gepflegt: gegossen, Unkraut entfernt, Grabfläche gesäubert und frischen Sommerschmuck gesetzt. Das Grab ist in würdevollem Zustand. Herzliche Grüße aus Wien.
+    <div class="guar reveal" style="margin-top:34px">
+      <div class="shield"><svg width="26" height="26" viewBox="0 0 24 24" fill="none"><path d="M12 2l8 3v6c0 5-3.5 8.5-8 11-4.5-2.5-8-6-8-11V5l8-3z" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/><path d="M9 12l2 2 4-4" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+      <div>
+        <h3>Design-Garantie</h3>
+        <p>Gefällt Ihnen die erste Designrichtung nicht, steigen Sie kostenlos aus — ohne Diskussion. Sie gehen kein Risiko ein, wir liefern Qualität.</p>
       </div>
     </div>
   </div>
 </section>
 
-<!-- PAKETE -->
-<section id="pakete" class="form-wrap" style="border-bottom:1px solid var(--border)">
+<!-- PRICING -->
+<section id="preis">
   <div class="wrap">
-    <span class="tag reveal">Pakete &amp; Preise</span>
-    <h2 class="reveal">Klare Pakete. <em>Keine Überraschungen.</em></h2>
-    <p class="section-lede reveal">Alle Preise sind Jahrespreise, bequem monatlich verrechenbar. Foto-Nachweis ist in jedem Paket enthalten. Jährlich kündbar.</p>
-    <div class="prices">
-      <div class="price reveal">
-        <h3>Basis</h3>
-        <div class="amt">€19<small> /Monat</small></div>
-        <div class="yr">€228 im Jahr · rund 10 Pflegegänge</div>
-        <ul>
-          <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none"><path d="M20 6L9 17l-5-5" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>Gießen der Bepflanzung</li>
-          <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none"><path d="M20 6L9 17l-5-5" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>Unkraut jäten &amp; Grab säubern</li>
-          <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none"><path d="M20 6L9 17l-5-5" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>Laub entfernen, Fläche abkehren</li>
-          <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none"><path d="M20 6L9 17l-5-5" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>Foto-Nachweis monatlich</li>
-        </ul>
-        <a href="#anfrage" class="btn btn-ghost">Basis anfragen</a>
-      </div>
-      <div class="price feature reveal">
-        <h3>Standard</h3>
-        <div class="amt">€39<small> /Monat</small></div>
-        <div class="yr">€468 im Jahr · rund 16 Pflegegänge</div>
-        <ul>
-          <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none"><path d="M20 6L9 17l-5-5" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>Alle Leistungen aus Basis</li>
-          <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none"><path d="M20 6L9 17l-5-5" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>Saisonale Wechselbepflanzung (Frühling, Sommer, Herbst)</li>
-          <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none"><path d="M20 6L9 17l-5-5" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>Grabschmuck zu Allerheiligen</li>
-          <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none"><path d="M20 6L9 17l-5-5" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>Foto-Nachweis nach jedem Gang</li>
-        </ul>
-        <a href="#anfrage" class="btn">Standard anfragen</a>
-      </div>
-      <div class="price reveal">
-        <h3>Premium</h3>
-        <div class="amt">€69<small> /Monat</small></div>
-        <div class="yr">€828 im Jahr · rund 20 Pflegegänge</div>
-        <ul>
-          <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none"><path d="M20 6L9 17l-5-5" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>Alle Leistungen aus Standard</li>
-          <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none"><path d="M20 6L9 17l-5-5" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>Grabstein-Reinigung 1× jährlich</li>
-          <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none"><path d="M20 6L9 17l-5-5" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>Sonderschmuck zum Jahrestag</li>
-          <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none"><path d="M20 6L9 17l-5-5" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>Persönlicher Ansprechpartner · auch englischsprachig</li>
-        </ul>
-        <a href="#anfrage" class="btn btn-ghost">Premium anfragen</a>
-      </div>
+    <div class="sec-head reveal">
+      <span class="tag">Investition</span>
+      <h2>Ein klarer Festpreis. <em>Kein Stundenchaos.</em></h2>
+      <p>Sie wissen vorher, was es kostet — und was es bringt. Eine gewonnene Privatbehandlung im Monat hat die Seite oft schon bezahlt.</p>
     </div>
-    <p class="price-note">Lieber erst kennenlernen? Einzelner Pflegegang ab €35 (Urnengrab) bzw. €49 (Erdgrab) — ganz ohne Abo.</p>
-  </div>
-</section>
-
-<!-- DIASPORA -->
-<section id="diaspora" class="diaspora">
-  <div class="wrap">
-    <span class="tag reveal">Für Angehörige im Ausland</span>
-    <h2 class="reveal">Sie leben weit weg? <em>Wir sind vor Ort.</em></h2>
-    <p class="section-lede reveal">Rund 640.000 Österreicherinnen und Österreicher leben im Ausland. Viele tragen ein Familiengrab in Wien im Herzen — können sich aber nicht selbst darum kümmern. Genau dafür gibt es Ewig Grün.</p>
-    <div class="diaspora-grid">
-      <div class="d-card reveal">
-        <h3>Foto nach jedem Besuch</h3>
-        <p>Sie sehen aus Hamburg, Zürich oder Chicago, dass das Grab gepflegt ist — als wären Sie selbst dort gewesen.</p>
+    <div class="price-wrap">
+      <div class="pcard main reveal">
+        <h3>Praxis-Website komplett</h3>
+        <div class="price">€4.900<small> einmalig</small></div>
+        <p class="sub">Die fertige, conversion-optimierte Website für Ihre Praxis. In 7 Tagen live.</p>
+        <ul>
+          <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none"><path d="M20 6L9 17l-5-5" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>Komplettes Design &amp; alle Texte von uns</li>
+          <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none"><path d="M20 6L9 17l-5-5" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>Mobil, schnell, Google-optimiert</li>
+          <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none"><path d="M20 6L9 17l-5-5" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>Termin-/Kontaktstrecke, die konvertiert</li>
+          <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none"><path d="M20 6L9 17l-5-5" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>DSGVO, Impressum &amp; Datenschutz</li>
+          <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none"><path d="M20 6L9 17l-5-5" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>Design-Garantie</li>
+        </ul>
+        <a href="#start" class="btn" data-ev="cta_price_main">Strategiegespräch sichern</a>
       </div>
-      <div class="d-card reveal">
-        <h3>Bequem aus dem Ausland zahlen</h3>
-        <p>Zahlung per Kreditkarte oder PayPal, in Euro. Kein Konto in Österreich nötig, keine Überweisungssorgen.</p>
+      <div class="pcard reveal">
+        <h3>Rundum-Betreuung</h3>
+        <div class="price">€290<small> /Monat</small></div>
+        <p class="sub">Optional. Damit Ihre Seite gepflegt, aktuell und sichtbar bleibt.</p>
+        <ul>
+          <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none"><path d="M20 6L9 17l-5-5" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>Hosting, Updates &amp; Backups</li>
+          <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none"><path d="M20 6L9 17l-5-5" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>Laufende Text- &amp; Bildänderungen</li>
+          <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none"><path d="M20 6L9 17l-5-5" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>Google-Sichtbarkeit im Blick</li>
+        </ul>
+        <a href="#start" class="btn ghost" data-ev="cta_price_care">Dazu buchen</a>
       </div>
-      <div class="d-card reveal">
-        <h3>Wir sprechen Ihre Sprache</h3>
-        <p>Persönlicher Ansprechpartner auf Deutsch oder Englisch, der auf Ihre Zeitzone Rücksicht nimmt.</p>
-      </div>
-    </div>
-    <figure class="diaspora-visual reveal">
-      <img src="img/gedenkkerze.jpeg" alt="Sanft leuchtende Gedenkkerze mit Tannengrün und Herbstlaub auf einem Grab in Wien" loading="lazy">
-      <figcaption>Ein Licht in Wien — auch wenn Sie weit entfernt sind.</figcaption>
-    </figure>
-    <p class="d-en reveal">You live abroad and your family grave is in Vienna? We maintain it with care and send you a photo after every visit. Simply get in touch — in English or German.</p>
-    <div class="reveal" style="text-align:center;margin-top:30px">
-      <a href="#anfrage" class="btn" style="background:#fff;color:var(--green-deep);border-color:#fff">Grab aus dem Ausland anfragen</a>
     </div>
   </div>
 </section>
 
 <!-- FAQ -->
-<section id="faq">
+<section id="faq" style="padding-top:0">
   <div class="narrow">
-    <span class="tag reveal">Häufige Fragen</span>
-    <h2 class="reveal">Was Angehörige <em>oft wissen möchten.</em></h2>
-    <div style="margin-top:42px">
-      <div class="faq-item reveal"><button class="faq-q">Wie kann ich sicher sein, dass das Grab wirklich gepflegt wird?<span class="pm">+</span></button><div class="faq-a"><p>Nach jedem Pflegegang erhalten Sie ein Foto mit Datum und einer kurzen Notiz, was wir gemacht haben. So sehen Sie jederzeit den tatsächlichen Zustand — ohne selbst zum Friedhof fahren zu müssen.</p></div></div>
-      <div class="faq-item reveal"><button class="faq-q">Welche Friedhöfe betreuen Sie?<span class="pm">+</span></button><div class="faq-a"><p>Wir sind auf allen größeren Wiener Friedhöfen tätig, darunter der Zentralfriedhof, sowie auf den Friedhöfen im Umland. Nennen Sie uns einfach Ihren Friedhof in der Anfrage — wir bestätigen die Betreuung umgehend.</p></div></div>
-      <div class="faq-item reveal"><button class="faq-q">Bin ich langfristig gebunden?<span class="pm">+</span></button><div class="faq-a"><p>Nein. Unsere Pflege-Abos sind jährlich kündbar. Wenn Sie uns zuerst kennenlernen möchten, buchen Sie einen einzelnen Pflegegang ab €35 — ganz ohne Verpflichtung.</p></div></div>
-      <div class="faq-item reveal"><button class="faq-q">Was kostet die Grabpflege genau?<span class="pm">+</span></button><div class="faq-a"><p>Unsere Pakete starten bei €19 im Monat (€228 im Jahr) für die Basis-Pflege. Standard liegt bei €39, Premium bei €69 monatlich. Alle Preise sind Festpreise — keine versteckten Kosten. Material für Sonderbepflanzung weisen wir transparent aus.</p></div></div>
-      <div class="faq-item reveal"><button class="faq-q">Ich lebe im Ausland — wie läuft das ab?<span class="pm">+</span></button><div class="faq-a"><p>Sie nennen uns das Grab online, zahlen bequem per Karte oder PayPal in Euro und erhalten nach jedem Besuch ein Foto per E-Mail oder WhatsApp. Auf Wunsch kommunizieren wir auf Englisch. Mehr dazu im Abschnitt „Für Angehörige im Ausland".</p></div></div>
-      <div class="faq-item reveal"><button class="faq-q">Kümmern Sie sich auch um stark vernachlässigte Gräber?<span class="pm">+</span></button><div class="faq-a"><p>Ja. Für verwahrloste Gräber bieten wir eine einmalige Erst-Aufbereitung ab €140 an. Danach übernimmt ein Pflege-Abo die regelmäßige Betreuung, damit das Grab dauerhaft würdevoll bleibt.</p></div></div>
+    <div class="sec-head reveal"><span class="tag">Häufige Fragen</span><h2>Gut zu wissen</h2></div>
+    <div style="margin-top:30px">
+      <div class="faq-item reveal"><button class="faq-q">Wirklich in 7 Tagen fertig?<span class="pm">+</span></button><div class="faq-a"><p>Ja. Wir arbeiten mit einem erprobten Prozess und modernen Werkzeugen, statt Projekte monatelang liegen zu lassen. Sobald wir Ihre Infos haben, steht die Seite innerhalb einer Woche. Die einzige Voraussetzung: dass Sie für Rückfragen kurz erreichbar sind.</p></div></div>
+      <div class="faq-item reveal"><button class="faq-q">Was muss ich selbst liefern?<span class="pm">+</span></button><div class="faq-a"><p>Sehr wenig: Ihr Logo (falls vorhanden), ein paar Eckdaten zu Leistungen und Team und — wenn vorhanden — Fotos. Die Texte schreiben wir, das Design entwerfen wir, die Technik übernehmen wir komplett.</p></div></div>
+      <div class="faq-item reveal"><button class="faq-q">Warum ist das günstiger als andere Agenturen?<span class="pm">+</span></button><div class="faq-a"><p>Weil wir spezialisiert sind und mit einem schlanken, KI-gestützten Prozess arbeiten. Wir erfinden das Rad nicht bei jedem Projekt neu — das spart Zeit und Kosten, ohne bei Qualität oder Individualität zu sparen.</p></div></div>
+      <div class="faq-item reveal"><button class="faq-q">Bin ich an Sie gebunden?<span class="pm">+</span></button><div class="faq-a"><p>Nein. Die Website gehört Ihnen. Die monatliche Rundum-Betreuung ist optional und jederzeit kündbar. Sie entscheiden, wie viel Sie selbst machen möchten.</p></div></div>
+      <div class="faq-item reveal"><button class="faq-q">Was, wenn mir das Ergebnis nicht gefällt?<span class="pm">+</span></button><div class="faq-a"><p>Dafür gibt es die Design-Garantie: Überzeugt Sie die erste Designrichtung nicht, steigen Sie kostenlos aus. Wir wollen Praxen, die mit Begeisterung live gehen — nicht widerwillig.</p></div></div>
     </div>
   </div>
 </section>
 
-<!-- ANFRAGE -->
-<section id="anfrage" class="form-wrap">
+<!-- START / LEAD -->
+<section id="start">
   <div class="narrow">
-    <span class="tag reveal">Unverbindliche Anfrage</span>
-    <h2 class="reveal">Erzählen Sie uns <em>von dem Grab.</em></h2>
-    <p class="section-lede reveal">Wir melden uns innerhalb eines Werktages persönlich bei Ihnen — mit einer klaren Empfehlung und einem Festpreis. Unverbindlich und kostenlos.</p>
-    <a href="tel:+4313456789" class="call-cta reveal">
-      <svg width="22" height="22" viewBox="0 0 24 24" fill="none"><path d="M6.6 10.8a14 14 0 006.6 6.6l2.2-2.2a1 1 0 011-.24 11 11 0 003.5.56 1 1 0 011 1V20a1 1 0 01-1 1A17 17 0 013 4a1 1 0 011-1h3.5a1 1 0 011 1 11 11 0 00.56 3.5 1 1 0 01-.24 1l-2.22 2.3z" fill="currentColor"/></svg>
-      <span>Lieber telefonisch? Rufen Sie uns an: <strong>+43 1 345 67 89</strong></span>
-    </a>
-    <form id="anfrageForm" name="anfrage" method="POST" data-netlify="true" netlify-honeypot="bot-field">
-      <input type="hidden" name="form-name" value="anfrage">
-      <p class="hp-field"><label>Bitte dieses Feld leer lassen: <input name="bot-field"></label></p>
-      <div class="field"><label for="name">Ihr Name</label><input type="text" id="name" name="name" required placeholder="Vor- und Nachname"></div>
-      <div class="field"><label for="email">E-Mail</label><input type="email" id="email" name="email" required placeholder="name@beispiel.at"></div>
-      <div class="field"><label for="tel">Telefon (optional)</label><input type="tel" id="tel" name="tel" placeholder="+43 …"></div>
-      <div class="field"><label for="friedhof">Friedhof in Wien / Umland</label><input type="text" id="friedhof" name="friedhof" placeholder="z. B. Zentralfriedhof"></div>
-      <div class="field"><label for="paket">Gewünschtes Paket</label>
-        <select id="paket" name="paket">
-          <option>Noch unentschlossen — bitte beraten</option>
-          <option>Basis (€19/Monat)</option>
-          <option>Standard (€39/Monat)</option>
-          <option>Premium (€69/Monat)</option>
-          <option>Einzelner Pflegegang</option>
-        </select>
-      </div>
-      <div class="field"><label for="ort">Wo leben Sie?</label>
-        <select id="ort" name="ort">
-          <option>In Wien / Umland</option>
-          <option>Anderes Bundesland</option>
-          <option>Im Ausland (Diaspora-Service)</option>
-        </select>
-      </div>
-      <div class="field full"><label for="msg">Ihre Nachricht (optional)</label><textarea id="msg" name="msg" placeholder="Grabnummer, Wünsche, oder einfach Ihre Situation – wir hören zu."></textarea></div>
-      <div class="consent">
-        <input type="checkbox" id="dsgvo" name="dsgvo" required value="ja">
-        <label for="dsgvo">Ich stimme der Verarbeitung meiner Daten zur Bearbeitung meiner Anfrage zu. Es gilt unsere <a href="#datenschutz">Datenschutzerklärung</a>. *</label>
-      </div>
-      <div class="form-foot">
-        <small>Ihre Daten werden ausschließlich zur Bearbeitung Ihrer Anfrage verwendet und nicht an Dritte weitergegeben.</small>
-        <button type="submit" class="btn">Anfrage absenden</button>
-      </div>
-      <div class="ok" id="okMsg">Vielen Dank für Ihr Vertrauen. Wir haben Ihre Anfrage erhalten und melden uns innerhalb eines Werktages persönlich bei Ihnen.</div>
-    </form>
-  </div>
-</section>
+    <div class="final reveal">
+      <h2>Lassen Sie uns 30 Minuten sprechen.</h2>
+      <p>Kostenlos und unverbindlich. Danach wissen Sie genau, wie Ihre neue Praxis-Website aussehen könnte — und was sie bringt. Wir nehmen pro Monat nur eine begrenzte Zahl an Projekten an.</p>
+      <a href="#lead" class="btn" data-ev="cta_final">Strategiegespräch anfragen</a>
+      <p class="micro">Antwort innerhalb eines Werktags · Keine Verpflichtung</p>
+    </div>
 
-<!-- IMPRESSUM & DATENSCHUTZ -->
-<section id="impressum" class="legal">
-  <div class="narrow">
-    <span class="tag reveal">Rechtliches</span>
-    <h2 class="reveal">Impressum</h2>
-    <p class="reveal note">Offenlegung gemäß § 5 ECG und § 25 MedienG. Bitte ersetzen Sie die markierten <span class="ph">Platzhalter</span> vor dem Live-Gang durch Ihre tatsächlichen Daten.</p>
-
-    <h3>Medieninhaber &amp; Diensteanbieter</h3>
-    <address class="reveal">
-      <span class="ph">Firmenname / Inhaber/in</span><br>
-      <span class="ph">Straße und Hausnummer</span><br>
-      <span class="ph">PLZ</span> Wien, Österreich<br>
-      E-Mail: <a href="mailto:hallo@ewig-gruen.at" style="color:var(--green)">hallo@ewig-gruen.at</a><br>
-      Telefon: <a href="tel:+4313456789" style="color:var(--green)">+43 1 345 67 89</a>
-    </address>
-
-    <h3>Unternehmensdaten</h3>
-    <p class="reveal">
-      Unternehmensgegenstand: Grabpflege und Friedhofsgärtnerei<br>
-      GISA-Zahl: <span class="ph">GISA-Zahl eintragen</span><br>
-      UID-Nummer: <span class="ph">ATU… (falls vorhanden)</span><br>
-      Gewerbebehörde / Mitgliedschaft: <span class="ph">z. B. WKO Wien</span>
-    </p>
-
-    <h3>Haftung für Inhalte</h3>
-    <p class="reveal">Die Inhalte dieser Website wurden mit größtmöglicher Sorgfalt erstellt. Für die Richtigkeit, Vollständigkeit und Aktualität der Inhalte wird jedoch keine Gewähr übernommen.</p>
-
-    <div id="datenschutz" class="legal-split">
-      <h2 class="reveal">Datenschutz</h2>
-      <p class="reveal note">Kurzfassung gemäß DSGVO. Bitte vor dem Live-Gang durch Ihre vollständige Datenschutzerklärung ergänzen.</p>
-
-      <h3>Verantwortlicher</h3>
-      <p class="reveal">Verantwortlich für die Datenverarbeitung ist <span class="ph">Firmenname / Inhaber/in</span>, <span class="ph">Adresse Wien</span>, erreichbar unter <a href="mailto:hallo@ewig-gruen.at" style="color:var(--green)">hallo@ewig-gruen.at</a>.</p>
-
-      <h3>Welche Daten wir verarbeiten</h3>
-      <p class="reveal">Wenn Sie das Anfrageformular nutzen, verarbeiten wir die von Ihnen angegebenen Daten (Name, E-Mail, ggf. Telefon, Friedhof, gewünschtes Paket sowie Ihre Nachricht) ausschließlich zur Bearbeitung Ihrer Anfrage und zur Kontaktaufnahme. Rechtsgrundlage ist Ihre Einwilligung (Art. 6 Abs. 1 lit. a DSGVO) sowie die Anbahnung eines Vertragsverhältnisses (Art. 6 Abs. 1 lit. b DSGVO).</p>
-
-      <h3>Speicherung &amp; Weitergabe</h3>
-      <p class="reveal">Ihre Daten werden nur so lange gespeichert, wie es zur Bearbeitung Ihrer Anfrage erforderlich ist, und nicht an unberechtigte Dritte weitergegeben. Das Formular wird technisch über Netlify Forms (Netlify, Inc.) verarbeitet; die Übermittlung erfolgt verschlüsselt.</p>
-
-      <h3>Ihre Rechte</h3>
-      <p class="reveal">Sie haben jederzeit das Recht auf Auskunft, Berichtigung, Löschung, Einschränkung der Verarbeitung, Datenübertragbarkeit und Widerruf Ihrer Einwilligung. Außerdem können Sie sich bei der österreichischen Datenschutzbehörde (dsb.gv.at) beschweren. Wenden Sie sich dazu an <a href="mailto:hallo@ewig-gruen.at" style="color:var(--green)">hallo@ewig-gruen.at</a>.</p>
+    <div class="lead reveal" id="lead">
+      <h3>Strategiegespräch anfragen</h3>
+      <p class="ls">Kurz ausfüllen — wir melden uns mit einem Terminvorschlag.</p>
+      <form id="leadForm" name="strategie" method="POST" data-netlify="true" netlify-honeypot="bot-field">
+        <input type="hidden" name="form-name" value="strategie">
+        <p style="display:none"><label>Leer lassen: <input name="bot-field"></label></p>
+        <div class="row2">
+          <div class="field"><label for="name">Ihr Name</label><input id="name" name="name" required placeholder="Dr. Vor- und Nachname"></div>
+          <div class="field"><label for="praxis">Praxis / Klinik</label><input id="praxis" name="praxis" placeholder="Name Ihrer Praxis"></div>
+        </div>
+        <div class="row2">
+          <div class="field"><label for="email">E-Mail</label><input id="email" type="email" name="email" required placeholder="name@praxis.at"></div>
+          <div class="field"><label for="tel">Telefon</label><input id="tel" type="tel" name="tel" placeholder="+43 …"></div>
+        </div>
+        <div class="field"><label for="fach">Fachrichtung</label>
+          <select id="fach" name="fach">
+            <option>Zahnmedizin</option>
+            <option>Ästhetik / Dermatologie</option>
+            <option>Allgemeinmedizin</option>
+            <option>Fachärztliche Ordination</option>
+            <option>Sonstige</option>
+          </select>
+        </div>
+        <div class="field"><label for="msg">Worum geht's? (optional)</label><textarea id="msg" name="msg" rows="3" placeholder="Aktuelle Website, Ziel, Zeitrahmen …"></textarea></div>
+        <button type="submit" class="btn dark" style="width:100%;justify-content:center" data-ev="lead_submit">Anfrage absenden</button>
+      </form>
+      <div class="okmsg" id="okmsg">Danke! Wir haben Ihre Anfrage erhalten und melden uns innerhalb eines Werktags mit einem Terminvorschlag für Ihr Strategiegespräch.</div>
     </div>
   </div>
 </section>
 
 <footer>
-  <div class="wrap">
-    <div class="foot-top">
-      <div>
-        <div class="foot-brand">
-          <svg width="22" height="22" viewBox="0 0 24 24" fill="none"><path d="M12 22V9" stroke="#A9CDB9" stroke-width="1.6" stroke-linecap="round"/><path d="M12 13C12 13 7.5 12.5 6 9C9.5 8 12 11 12 11C12 11 14.5 8 18 9C16.5 12.5 12 13 12 13Z" fill="#A9CDB9"/><path d="M12 8.5C12 8.5 9.8 7 10.4 4C13 4.4 12 8.5 12 8.5Z" fill="#A9CDB9"/></svg>
-          Ewig Grün
-        </div>
-        <p>Würdevolle Grabpflege in Wien und Umland — mit Foto-Nachweis nach jedem Pflegegang. Damit die Erinnerung gepflegt bleibt.</p>
-      </div>
-      <div class="foot-col">
-        <h4>Service</h4>
-        <a href="#ablauf">So funktioniert's</a>
-        <a href="#pakete">Pakete &amp; Preise</a>
-        <a href="#diaspora">Für Angehörige im Ausland</a>
-        <a href="#faq">Häufige Fragen</a>
-      </div>
-      <div class="foot-col">
-        <h4>Kontakt</h4>
-        <a href="#anfrage">Grab anfragen</a>
-        <a href="mailto:hallo@ewig-gruen.at">hallo@ewig-gruen.at</a>
-        <a href="tel:+4313456789">+43 1 345 67 89</a>
-        <a href="#impressum">Impressum &amp; Datenschutz</a>
-      </div>
-    </div>
-    <div class="foot-bottom">
-      <span class="mono">© 2026 Ewig Grün · Grabpflege Wien</span>
-      <span><a href="#impressum">Impressum</a> · <a href="#datenschutz">Datenschutz</a></span>
-    </div>
+  <div class="wrap foot-in">
+    <span>© 2026 Wiener Webstudio · Praxis-Websites für Ärzte &amp; Kliniken in AT &amp; DE</span>
+    <span><a href="#preis">Preis</a> · <a href="#faq">FAQ</a> · <a href="#start">Kontakt</a></span>
   </div>
 </footer>
 
 <script>
-// FAQ accordion
-document.querySelectorAll('.faq-q').forEach(function(b){
-  b.addEventListener('click',function(){
-    var item=b.parentElement;
-    var open=item.classList.contains('open');
-    document.querySelectorAll('.faq-item').forEach(function(i){i.classList.remove('open')});
-    if(!open)item.classList.add('open');
-  });
-});
-// reveal on scroll
-var io=new IntersectionObserver(function(entries){
-  entries.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}});
-},{threshold:0.12,rootMargin:'0px 0px -40px 0px'});
+// reveal
+var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.12,rootMargin:'0px 0px -40px 0px'});
 document.querySelectorAll('.reveal').forEach(function(el){io.observe(el)});
-// form: submit to Netlify Forms via fetch, keep friendly thank-you
-document.getElementById('anfrageForm').addEventListener('submit',function(ev){
-  ev.preventDefault();
-  var form=this;
-  var n=document.getElementById('name').value.trim();
-  var m=document.getElementById('email').value.trim();
-  if(!n||!m){alert('Bitte geben Sie Ihren Namen und Ihre E-Mail-Adresse an.');return;}
-  if(!document.getElementById('dsgvo').checked){alert('Bitte stimmen Sie der Verarbeitung Ihrer Daten zu, damit wir Ihre Anfrage bearbeiten dürfen.');return;}
-  var data=new URLSearchParams(new FormData(form)).toString();
-  function showThanks(){
-    form.querySelectorAll('.field,.consent,.form-foot').forEach(function(x){x.style.display='none'});
-    document.getElementById('okMsg').style.display='block';
-  }
-  fetch('/',{method:'POST',headers:{'Content-Type':'application/x-www-form-urlencoded'},body:data})
-    .then(showThanks)
-    .catch(showThanks);
+// faq
+document.querySelectorAll('.faq-q').forEach(function(b){b.addEventListener('click',function(){var it=b.parentElement,o=it.classList.contains('open');document.querySelectorAll('.faq-item').forEach(function(i){i.classList.remove('open')});if(!o)it.classList.add('open')})});
+// tracking hooks — feuern in dataLayer/gtag, sobald GA4/Google Ads eingebunden ist
+function track(n,p){try{window.dataLayer=window.dataLayer||[];window.dataLayer.push(Object.assign({event:n},p||{}));if(typeof gtag==='function')gtag('event',n,p||{})}catch(e){}}
+document.querySelectorAll('[data-ev]').forEach(function(el){el.addEventListener('click',function(){track(el.getAttribute('data-ev'))})});
+// lead form
+document.getElementById('leadForm').addEventListener('submit',function(ev){
+  ev.preventDefault();var f=this;
+  if(!document.getElementById('name').value.trim()||!document.getElementById('email').value.trim()){alert('Bitte Name und E-Mail angeben.');return;}
+  var data=new URLSearchParams(new FormData(f)).toString();
+  function done(){f.style.display='none';document.getElementById('okmsg').style.display='block';track('generate_lead',{fach:document.getElementById('fach').value});}
+  fetch('/',{method:'POST',headers:{'Content-Type':'application/x-www-form-urlencoded'},body:data}).then(done).catch(done);
 });
 </script>
 </body>
